@@ -374,9 +374,9 @@ function pressScene(id, { incline, dumbbells, act }) {
   });
 }
 
-const bench1 = pressScene('panca-piana', { incline: false, dumbbells: false, act: (a) => ({ back: a, upperArm: a * 0.5 }) });
-const bench2 = pressScene('panca-manubri', { incline: false, dumbbells: true, act: (a) => ({ back: a, upperArm: a * 0.4 }) });
-const bench3 = pressScene('panca-inclinata-manubri', { incline: true, dumbbells: true, act: (a) => ({ back: a, upperArm: a * 0.5 }) });
+const bench1 = pressScene('panca-piana', { incline: false, dumbbells: false, act: (a) => ({ chest: a, upperArm: a * 0.5 }) });
+const bench2 = pressScene('panca-manubri', { incline: false, dumbbells: true, act: (a) => ({ chest: a, upperArm: a * 0.4 }) });
+const bench3 = pressScene('panca-inclinata-manubri', { incline: true, dumbbells: true, act: (a) => ({ chest: a, upperArm: a * 0.5 }) });
 
 const hipThrust = scene({
   id: 'hip-thrust',
