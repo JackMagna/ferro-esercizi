@@ -238,7 +238,8 @@ export function mannequin() {
     }
     // Tronco orientato da bacino a petto.
     const up = j.chest.clone().sub(j.pelvis).normalize();
-    const side = V(0, 0, 1);
+    // Fianco sinistro: +z, salvo corpi ruotati (plank laterale, torsioni) che passano j.side.
+    const side = j.side ? j.side.clone().normalize() : V(0, 0, 1);
     const front = up.clone().cross(side).normalize();
     const sideN = front.clone().cross(up).normalize();
     const basis = new THREE.Matrix4().makeBasis(front, up, sideN);
