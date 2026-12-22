@@ -19,7 +19,59 @@ const groups = KINDS.map((k) => [k, items.filter((g) => g.kind === k)]).filter((
 const page = read('esempi/index.html');
 const head = page.slice(0, page.indexOf('<main>'));
 const extraCss = '.toc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}.toc a{color:var(--chalk)}.group{font-family:var(--display);font-size:28px;margin:12px 0 0;color:var(--plate)}\n';
-const headOut = head.includes('.toc{') ? head : head.replace('</style>', extraCss + '</style>');
+const withCss = head.includes('.toc{') ? head : head.replace('</style>', extraCss + '</style>');
+
+// Dati per i motori di ricerca: titolo, descrizione, anteprima per i social e i video come VideoObject.
+const SITE = 'https://jackmagna.github.io/ferro-esercizi/';
+const PAGE = SITE + 'esempi/';
+const DATE = '2026-12-22';
+const LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
+const desc = `${items.length} esercizi da palestra animati in 3D, con il disegno della posizione e le istruzioni in italiano: macchine, cavi, pesi liberi e corpo libero. Gratis, licenza CC BY-SA 4.0.`;
+const media = (id, ext) => `${SITE}dist/animations/${id}.${ext}`;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Esercizi da palestra animati',
+  description: desc,
+  url: PAGE,
+  inLanguage: 'it',
+  license: LICENSE,
+  isPartOf: { '@type': 'WebSite', name: 'ferro-esercizi', url: 'https://github.com/JackMagna/ferro-esercizi' },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: items.length,
+    itemListElement: items.map((g, i) => ({
+      '@type': 'VideoObject',
+      position: i + 1,
+      name: `${g.name}: come si esegue`,
+      description: g.steps.join(' ').slice(0, 300),
+      thumbnailUrl: media(g.id, 'poster.webp'),
+      contentUrl: media(g.id, 'mp4'),
+      uploadDate: DATE,
+      url: `${PAGE}#${g.id}`,
+      inLanguage: 'it',
+      license: LICENSE,
+    })),
+  },
+};
+const seo = [
+  `<title>Esercizi da palestra animati: ${items.length} video 3D con istruzioni in italiano | ferro-esercizi</title>`,
+  `<meta name="description" content="${esc(desc)}">`,
+  `<link rel="canonical" href="${PAGE}">`,
+  '<meta property="og:type" content="website">',
+  '<meta property="og:locale" content="it_IT">',
+  '<meta property="og:title" content="Esercizi da palestra animati, con istruzioni in italiano">',
+  `<meta property="og:description" content="${esc(desc)}">`,
+  `<meta property="og:url" content="${PAGE}">`,
+  `<meta property="og:image" content="${media('panca-piana', 'poster.webp')}">`,
+  '<meta name="twitter:card" content="summary_large_image">',
+  `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`,
+].join('\n');
+// Toglie i dati della volta precedente e li rimette aggiornati dopo il viewport.
+const headOut = withCss
+  .replace(/<title>[\s\S]*?<\/title>\n?/, '')
+  .replace(/<meta name="description"[^>]*>\n?|<link rel="canonical"[^>]*>\n?|<meta property="og:[^>]*>\n?|<meta name="twitter:[^>]*>\n?|<script type="application\/ld\+json">[\s\S]*?<\/script>\n?/g, '')
+  .replace(/(<meta name="viewport"[^>]*>\n)/, `$1${seo}\n`);
 
 const article = (g) => `<article class="ex" id="${g.id}">
 <header><h2>${esc(g.name)}</h2>${g.cue ? `<p class="cue">«${esc(g.cue.replace(/^«|»$/g, ''))}»</p>` : ''}</header>
@@ -34,7 +86,8 @@ const article = (g) => `<article class="ex" id="${g.id}">
 
 const total = items.reduce((s, g) => s + kb(g.id, 'webm') + kb(g.id, 'setup.webp'), 0);
 const body = `<main>
-<section class="intro"><span class="tag">${items.length} esercizi</span><h1>Esercizi animati per Ferro</h1>
+<section class="intro"><span class="tag">${items.length} esercizi</span><h1>Esercizi da palestra animati</h1>
+<p>Video 3D, disegno della posizione di partenza e istruzioni in italiano per ${items.length} esercizi: macchine, cavi, pesi liberi e corpo libero. Si possono riusare liberamente (CC BY-SA 4.0). Li usa l'app <a href="https://palestra-kohl.vercel.app">Ferro</a>; file e schede sono su <a href="https://github.com/JackMagna/ferro-esercizi">GitHub</a>.</p>
 <p>Manichino neutro, macchine generiche senza marchi, il muscolo che lavora si colora di giallo Ferro mentre spinge o tira. I numeri gialli nel disegno corrispondono ai passi di «Prima di iniziare».</p>
 <nav class="toc">${groups.map(([, xs]) => xs.map((g) => `<a href="#${g.id}">${esc(g.name.replace(/ \(.*\)$/, ''))}</a>`).join('')).join('')}</nav></section>
 ${groups.map(([k, xs]) => `<h2 class="group">${TITLES[k]}</h2>\n${xs.map(article).join('\n')}`).join('\n')}
