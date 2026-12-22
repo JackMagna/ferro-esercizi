@@ -1,11 +1,23 @@
-# ferro-esercizi
+# ferro-esercizi: esercizi da palestra animati, con le istruzioni in italiano
 
-Schede di esecuzione degli esercizi in palestra, **in italiano**, scritte come le spiegherebbe un coach:
-come regolare la macchina, come si esegue, gli errori comuni con la correzione, dove si deve sentire
-e quando fermarsi. Le usa l'app [Ferro](https://github.com/JackMagna/ferro); chiunque può riusarle.
+**Libreria aperta e gratuita di esercizi per la palestra**: per ogni esercizio un'animazione 3D, il disegno della
+posizione di partenza e una scheda scritta come la spiegherebbe un coach: come regolare la macchina, come si esegue,
+gli errori comuni con la correzione, dove si deve sentire e quando fermarsi.
 
-Oggi: **45 schede**, collegate a **56 esercizi** di [free-exercise-db](https://github.com/yuhonas/free-exercise-db)
-(macchine, cavi, pesi liberi, corpo libero).
+- **85 esercizi** con scheda, video e disegno: macchine (leg press, lat machine, chest press…), cavi, pesi liberi
+  (panca piana, squat, stacco, curl…) e corpo libero (plank, piegamenti, trazioni, crunch…).
+- Collegati a **125 esercizi** di [free-exercise-db](https://github.com/yuhonas/free-exercise-db), per chi usa già quella libreria.
+- **Licenza aperta** ([CC BY-SA 4.0](LICENSE) per testi e video, [MIT](LICENSE-CODE) per il codice), file leggeri
+  (circa 25 KB a video) che funzionano anche offline.
+- Pagina con tutti i video: **[esempi](https://jackmagna.github.io/ferro-esercizi/esempi/)**
+  (la stessa pagina è nel repository: [esempi/index.html](esempi/index.html)).
+
+Le usa l'app [Ferro](https://palestra-kohl.vercel.app), il diario della scheda di palestra. Chiunque può riusarle:
+app di fitness, siti di personal trainer, palestre, scuole.
+
+> **In English:** an open library of **85 animated gym exercises** (3D videos made in code with three.js, setup
+> drawings and step-by-step guides in Italian), free to reuse under CC BY-SA 4.0. Videos are WebM/MP4 of about
+> 25 KB, linked to [free-exercise-db](https://github.com/yuhonas/free-exercise-db) ids. Translations are welcome.
 
 ## Animazioni
 
