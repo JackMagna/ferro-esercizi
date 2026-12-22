@@ -1,0 +1,45 @@
+{
+  "id": "pullover",
+  "name": "Pullover con manubrio",
+  "aliases": [
+    "pullover",
+    "pullover manubrio",
+    "pull over",
+    "pullover su panca"
+  ],
+  "libraryIds": [
+    "Bent-Arm_Dumbbell_Pullover"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Petto, dorsali, tricipiti",
+  "setup": [
+    "Sdraiati sulla panca, piedi a terra.",
+    "Tieni un manubrio con due mani sopra il petto, gomiti appena piegati."
+  ],
+  "steps": [
+    "Porta il manubrio dietro la testa con un arco, tenendo la stessa piega dei gomiti.",
+    "Scendi finché senti un allungamento sotto le ascelle, senza inarcare la schiena.",
+    "Riporta il manubrio sopra il petto con lo stesso arco."
+  ],
+  "mistakes": [
+    {
+      "error": "Inarcare la schiena per scendere di più.",
+      "fix": "Fermati prima: costole giù, addome contratto."
+    },
+    {
+      "error": "Piegare e distendere i gomiti.",
+      "fix": "La piega resta uguale."
+    },
+    {
+      "error": "Usare un manubrio troppo pesante.",
+      "fix": "Il peso passa sopra il viso: scegli un carico che controlli bene."
+    }
+  ],
+  "cue": "Arco ampio, gomiti fermi, costole giù.",
+  "feel": "Allungamento sotto le ascelle e nel petto.",
+  "stop": "Fermati se senti dolore alla spalla.",
+  "sources": [
+    "ace-pullover"
+  ],
+  "reviewedBy": null
+}

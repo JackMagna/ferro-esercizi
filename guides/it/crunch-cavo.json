@@ -1,0 +1,46 @@
+{
+  "id": "crunch-cavo",
+  "name": "Crunch al cavo",
+  "aliases": [
+    "crunch al cavo",
+    "crunch cavo",
+    "cable crunch",
+    "crunch in ginocchio al cavo"
+  ],
+  "libraryIds": [
+    "Cable_Crunch"
+  ],
+  "kind": "cavi",
+  "muscles": "Addome",
+  "setup": [
+    "Carrucola in alto con la corda.",
+    "In ginocchio davanti alla macchina, mani con la corda ai lati della testa.",
+    "Anche piegate, busto un po' in avanti."
+  ],
+  "steps": [
+    "Arrotola la schiena e porta i gomiti verso le cosce.",
+    "Le anche restano ferme: si muove solo l'addome.",
+    "Torna su lentamente fino a sentire un leggero allungamento."
+  ],
+  "mistakes": [
+    {
+      "error": "Sedersi sui talloni per tirare.",
+      "fix": "Anche ferme: piega solo la schiena."
+    },
+    {
+      "error": "Tirare con le braccia.",
+      "fix": "Mani ferme ai lati della testa."
+    },
+    {
+      "error": "Carico troppo alto.",
+      "fix": "Scegli un peso che ti lascia arrotolare bene."
+    }
+  ],
+  "cue": "Anche ferme, gomiti verso le cosce.",
+  "feel": "Lavoro nell'addome.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "exrx-cablecrunch"
+  ],
+  "reviewedBy": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "alzate-laterali-cavo",
+  "name": "Alzate laterali al cavo",
+  "aliases": [
+    "alzate laterali al cavo",
+    "alzate laterali cavo",
+    "cable lateral raise",
+    "alzate laterali ai cavi"
+  ],
+  "libraryIds": [
+    "Cable_Seated_Lateral_Raise"
+  ],
+  "kind": "cavi",
+  "muscles": "Spalle (parte laterale)",
+  "setup": [
+    "Carrucola nella posizione più bassa, mettiti di fianco alla macchina.",
+    "Prendi la maniglia con la mano lontana dalla macchina, il cavo passa davanti alle gambe.",
+    "In piedi o seduto, busto dritto, gomito appena piegato."
+  ],
+  "steps": [
+    "Alza il braccio di lato fino all'altezza della spalla.",
+    "Tieni un istante.",
+    "Torna giù lentamente, senza lasciar scendere di colpo il peso."
+  ],
+  "mistakes": [
+    {
+      "error": "Inclinarsi di lato per tirare.",
+      "fix": "Busto fermo: se ti inclini, il carico è troppo."
+    },
+    {
+      "error": "Mano più alta del gomito.",
+      "fix": "Guida con il gomito, la mano segue."
+    },
+    {
+      "error": "Spalla che sale verso l'orecchio.",
+      "fix": "Spalla bassa, il lavoro è di lato."
+    }
+  ],
+  "cue": "Guida col gomito, busto fermo.",
+  "feel": "Lavoro sul lato della spalla.",
+  "stop": "Fermati se senti dolore dentro la spalla.",
+  "sources": [
+    "ace-lateral"
+  ],
+  "reviewedBy": null
+}

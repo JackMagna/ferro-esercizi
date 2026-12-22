@@ -1,0 +1,47 @@
+{
+  "id": "chest-press-inclinata",
+  "name": "Chest press inclinata",
+  "aliases": [
+    "chest press inclinata",
+    "incline chest press",
+    "distensioni inclinate alla macchina",
+    "panca inclinata alla macchina"
+  ],
+  "libraryIds": [
+    "Leverage_Incline_Chest_Press"
+  ],
+  "kind": "macchina",
+  "muscles": "Parte alta del petto, spalle anteriori, tricipiti",
+  "setup": [
+    "Regola il sedile in modo che le maniglie siano all'altezza della parte alta del petto, sotto le clavicole.",
+    "Schiena e testa appoggiate, piedi a terra.",
+    "Se c'è la leva per i piedi, usala per portare le maniglie in posizione."
+  ],
+  "steps": [
+    "Spingi in alto e in avanti finché le braccia sono quasi distese.",
+    "Torna lentamente finché senti un leggero allungamento al petto.",
+    "Senza far toccare il pacco pesi, riparti."
+  ],
+  "mistakes": [
+    {
+      "error": "Sedile troppo basso.",
+      "fix": "Diventa una spinta per le spalle: alzalo finché le maniglie sono sotto le clavicole."
+    },
+    {
+      "error": "Spalle che salgono verso le orecchie.",
+      "fix": "Scapole indietro e in basso contro lo schienale."
+    },
+    {
+      "error": "Gomiti bloccati di colpo in alto.",
+      "fix": "Fermati poco prima della distensione completa."
+    }
+  ],
+  "cue": "Maniglie sotto le clavicole, spingi in alto e avanti.",
+  "feel": "Lavoro nella parte alta del petto e davanti alle spalle.",
+  "stop": "Fermati se senti dolore dentro la spalla.",
+  "sources": [
+    "exrx-inclinepress",
+    "ace-incline"
+  ],
+  "reviewedBy": null
+}

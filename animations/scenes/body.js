@@ -42,7 +42,7 @@ const pushup = scene({
           const w = V(handX + 0.02, 0.08, z * 0.3);
           arm(j, s, w, w.clone().add(V(0.08, -0.04, 0)), V(-0.6, 0.4, z));
         }
-        man.update(j, { back: act, upperArm: act * 0.6, core: 0.3 });
+        man.update(j, { chest: act, upperArm: act * 0.6, core: 0.3 });
       },
       markers: () => [
         { n: 1, at: j.handL.clone().add(V(0.06, 0.08, 0.14)) },
@@ -124,7 +124,7 @@ const dip = scene({
           leg(j, s, pelvis.clone().add(V(-0.32, -0.72, z * 0.05)), V(0.3, -1, 0), V(1, -0.3, z * 0.1));
           hold(j, s, V(0.02, 1.2, z * 0.27), V(-1, 0.1, z * 0.15), 0.05);
         }
-        man.update(j, { upperArm: act, back: act * 0.6 });
+        man.update(j, { upperArm: act, chest: act * 0.6 });
       },
       markers: () => [
         { n: 1, at: j.handL.clone().add(V(0.12, 0.05, 0.1)) },

@@ -1,0 +1,46 @@
+{
+  "id": "leg-raise-sbarra",
+  "name": "Sollevamento gambe alla sbarra",
+  "aliases": [
+    "leg raise alla sbarra",
+    "hanging leg raise",
+    "sollevamento gambe alla sbarra",
+    "alzate gambe alla sbarra",
+    "ginocchia al petto alla sbarra"
+  ],
+  "libraryIds": [
+    "Hanging_Leg_Raise"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, flessori dell'anca",
+  "setup": [
+    "Appenditi alla sbarra con presa poco più larga delle spalle.",
+    "Spalle attive (non lasciarti cadere), gambe unite."
+  ],
+  "steps": [
+    "Solleva le gambe (o le ginocchia, per iniziare) arrotolando il bacino.",
+    "Sali finché riesci senza dondolare.",
+    "Torna giù lentamente."
+  ],
+  "mistakes": [
+    {
+      "error": "Dondolare per salire.",
+      "fix": "Fermati, poi riparti dalla posizione ferma."
+    },
+    {
+      "error": "Sollevare solo le gambe senza arrotolare il bacino.",
+      "fix": "Pensa a portare il pube verso l'ombelico."
+    },
+    {
+      "error": "Scendere di colpo.",
+      "fix": "Discesa lenta e controllata."
+    }
+  ],
+  "cue": "Fermo, arrotola il bacino, giù lento.",
+  "feel": "Lavoro nell'addome e davanti alle anche.",
+  "stop": "Fermati se senti dolore lombare o alle spalle.",
+  "sources": [
+    "catalyst-hlr"
+  ],
+  "reviewedBy": null
+}

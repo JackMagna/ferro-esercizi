@@ -1,0 +1,46 @@
+{
+  "id": "curl-concentrato",
+  "name": "Curl concentrato",
+  "aliases": [
+    "curl concentrato",
+    "concentration curl",
+    "curl di concentrazione"
+  ],
+  "libraryIds": [
+    "Concentration_Curls"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Bicipiti",
+  "setup": [
+    "Siediti sul bordo di una panca, gambe aperte, piedi a terra.",
+    "Manubrio in una mano, retro del braccio appoggiato all'interno della coscia.",
+    "Busto appena piegato in avanti, l'altra mano sull'altra coscia."
+  ],
+  "steps": [
+    "Piega il gomito e porta il manubrio verso la spalla.",
+    "Tieni un istante stringendo il bicipite.",
+    "Torna giù lentamente fino a braccio quasi disteso.",
+    "Finisci le ripetizioni e cambia braccio."
+  ],
+  "mistakes": [
+    {
+      "error": "Alzare il busto per aiutarti.",
+      "fix": "Busto fermo: si muove solo l'avambraccio."
+    },
+    {
+      "error": "Braccio che si stacca dalla coscia.",
+      "fix": "Tienilo appoggiato per tutta la serie."
+    },
+    {
+      "error": "Discesa veloce.",
+      "fix": "Scendi in 2-3 secondi."
+    }
+  ],
+  "cue": "Braccio sulla coscia, busto fermo.",
+  "feel": "Lavoro concentrato davanti al braccio.",
+  "stop": "Fermati se senti dolore al gomito.",
+  "sources": [
+    "ace-biceps-study"
+  ],
+  "reviewedBy": null
+}

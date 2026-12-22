@@ -1,0 +1,46 @@
+{
+  "id": "ab-wheel",
+  "name": "Ruota per addominali",
+  "aliases": [
+    "ab wheel",
+    "ruota addominali",
+    "rotella addominali",
+    "roll out",
+    "rollout"
+  ],
+  "libraryIds": [
+    "Ab_Roller"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, dorsali, spalle",
+  "setup": [
+    "In ginocchio su un tappetino, ruota (o bilanciere con dischi) davanti alle ginocchia.",
+    "Mani sulle maniglie larghe come le spalle, braccia distese."
+  ],
+  "steps": [
+    "Fai rotolare la ruota in avanti allungando il corpo, bacino in avanti.",
+    "Vai avanti solo finché la schiena resta dritta.",
+    "Tira con l'addome e le braccia per tornare indietro."
+  ],
+  "mistakes": [
+    {
+      "error": "Schiena che si inarca verso il pavimento.",
+      "fix": "Addome contratto e glutei stretti: fermati prima."
+    },
+    {
+      "error": "Andare troppo lontano all'inizio.",
+      "fix": "Aumenta la distanza un po' alla volta."
+    },
+    {
+      "error": "Tornare indietro piegando le anche.",
+      "fix": "Torna con il corpo in un pezzo solo."
+    }
+  ],
+  "cue": "Addome stretto, vai avanti solo finché tieni.",
+  "feel": "Lavoro intenso in tutto l'addome.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "ace-rollout"
+  ],
+  "reviewedBy": null
+}

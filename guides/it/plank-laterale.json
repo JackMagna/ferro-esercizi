@@ -1,0 +1,45 @@
+{
+  "id": "plank-laterale",
+  "name": "Plank laterale",
+  "aliases": [
+    "plank laterale",
+    "side plank",
+    "ponte laterale",
+    "plank di lato"
+  ],
+  "libraryIds": [
+    "Side_Bridge"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Obliqui, addome, glutei",
+  "setup": [
+    "Sdraiati su un fianco, gambe distese e piedi uno sopra l'altro.",
+    "Gomito sotto la spalla, avambraccio a terra."
+  ],
+  "steps": [
+    "Solleva il bacino finché il corpo è dritto dalla testa ai piedi.",
+    "Tieni la posizione respirando normalmente.",
+    "Scendi, poi ripeti sull'altro lato."
+  ],
+  "mistakes": [
+    {
+      "error": "Bacino che cade verso terra.",
+      "fix": "Spingi il fianco in alto: corpo dritto."
+    },
+    {
+      "error": "Spalla che si schiaccia verso l'orecchio.",
+      "fix": "Spingi il pavimento con l'avambraccio."
+    },
+    {
+      "error": "Bacino che va indietro.",
+      "fix": "Testa, bacino e piedi sulla stessa linea."
+    }
+  ],
+  "cue": "Fianco su, corpo dritto.",
+  "feel": "Lavoro sul fianco dell'addome.",
+  "stop": "Fermati se senti dolore alla spalla o alla schiena.",
+  "sources": [
+    "ace-sideplank"
+  ],
+  "reviewedBy": null
+}

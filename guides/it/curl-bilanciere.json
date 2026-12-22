@@ -7,7 +7,8 @@
     "bicipiti bilanciere"
   ],
   "libraryIds": [
-    "Barbell_Curl"
+    "Barbell_Curl",
+    "EZ-Bar_Curl"
   ],
   "kind": "pesi liberi",
   "muscles": "Bicipiti, avambracci",

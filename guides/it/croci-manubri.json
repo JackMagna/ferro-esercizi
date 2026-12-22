@@ -1,0 +1,51 @@
+{
+  "id": "croci-manubri",
+  "name": "Croci con manubri",
+  "aliases": [
+    "croci",
+    "croci manubri",
+    "croci su panca",
+    "croci panca piana",
+    "croci panca inclinata",
+    "dumbbell fly",
+    "aperture con manubri"
+  ],
+  "libraryIds": [
+    "Dumbbell_Flyes",
+    "Incline_Dumbbell_Flyes",
+    "Decline_Dumbbell_Flyes"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Petto, spalle anteriori",
+  "setup": [
+    "Sdraiati sulla panca (piana o inclinata) con un manubrio per mano, piedi a terra.",
+    "Porta i manubri sopra il petto, palmi che si guardano, gomiti appena piegati.",
+    "Scapole strette e abbassate contro la panca."
+  ],
+  "steps": [
+    "Apri le braccia ad arco verso l'esterno, tenendo la stessa piega dei gomiti.",
+    "Scendi finché senti un buon allungamento al petto, con le mani circa all'altezza delle spalle.",
+    "Richiudi le braccia con lo stesso arco, come per abbracciare un albero."
+  ],
+  "mistakes": [
+    {
+      "error": "Piegare e distendere i gomiti durante il movimento.",
+      "fix": "La piega resta uguale: si muove solo la spalla, se no diventa una distensione."
+    },
+    {
+      "error": "Scendere troppo in basso.",
+      "fix": "Fermati quando le mani sono all'altezza delle spalle: più giù si carica la spalla."
+    },
+    {
+      "error": "Usare manubri pesanti come nella distensione.",
+      "fix": "Le croci vogliono carichi leggeri e lenti."
+    }
+  ],
+  "cue": "Gomiti morbidi e fermi, abbraccia un albero.",
+  "feel": "Allungamento e lavoro nel petto.",
+  "stop": "Fermati se senti dolore davanti alla spalla in basso.",
+  "sources": [
+    "ace-fly"
+  ],
+  "reviewedBy": null
+}

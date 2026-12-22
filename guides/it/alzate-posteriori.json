@@ -1,0 +1,50 @@
+{
+  "id": "alzate-posteriori",
+  "name": "Alzate posteriori con manubri",
+  "aliases": [
+    "alzate posteriori",
+    "reverse fly manubri",
+    "aperture posteriori",
+    "deltoidi posteriori",
+    "alzate a busto flesso",
+    "rear delt raise"
+  ],
+  "libraryIds": [
+    "Reverse_Flyes",
+    "Seated_Bent-Over_Rear_Delt_Raise",
+    "Lying_Rear_Delt_Raise"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Spalle posteriori, muscoli tra le scapole",
+  "setup": [
+    "Appoggia il petto su una panca inclinata, oppure siediti e piega il busto in avanti sulle cosce.",
+    "Un manubrio per mano, braccia che pendono sotto le spalle, gomiti appena piegati.",
+    "Collo in linea con la schiena."
+  ],
+  "steps": [
+    "Apri le braccia di lato fino all'altezza delle spalle, gomiti che guidano.",
+    "Tieni un istante stringendo le scapole.",
+    "Torna giù lentamente."
+  ],
+  "mistakes": [
+    {
+      "error": "Usare manubri pesanti e dare lo slancio col busto.",
+      "fix": "Carichi leggeri: le spalle posteriori sono muscoli piccoli."
+    },
+    {
+      "error": "Spalle che salgono verso le orecchie.",
+      "fix": "Tienile basse: lavora tra le scapole, non il collo."
+    },
+    {
+      "error": "Alzare la testa per guardarsi allo specchio.",
+      "fix": "Sguardo a terra, collo in linea."
+    }
+  ],
+  "cue": "Leggero, gomiti larghi, scapole strette.",
+  "feel": "Lavoro dietro le spalle e tra le scapole.",
+  "stop": "Fermati se senti dolore al collo o dentro la spalla.",
+  "sources": [
+    "ace-revfly"
+  ],
+  "reviewedBy": null
+}

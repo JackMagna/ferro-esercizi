@@ -1,0 +1,49 @@
+{
+  "id": "scrollate",
+  "name": "Scrollate",
+  "aliases": [
+    "scrollate",
+    "shrug",
+    "shrugs",
+    "scrollate manubri",
+    "scrollate bilanciere",
+    "alzate di spalle"
+  ],
+  "libraryIds": [
+    "Barbell_Shrug",
+    "Dumbbell_Shrug"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Trapezi",
+  "setup": [
+    "In piedi, bilanciere davanti alle cosce o un manubrio per mano ai fianchi.",
+    "Presa alla larghezza delle spalle, braccia distese, ginocchia morbide."
+  ],
+  "steps": [
+    "Alza le spalle dritte verso le orecchie, più in alto che puoi.",
+    "Tieni un istante.",
+    "Torna giù lentamente."
+  ],
+  "mistakes": [
+    {
+      "error": "Ruotare le spalle in cerchio.",
+      "fix": "Solo su e giù: ruotare non aiuta e carica la spalla."
+    },
+    {
+      "error": "Piegare le braccia per tirare.",
+      "fix": "Braccia distese, si muovono solo le spalle."
+    },
+    {
+      "error": "Spingere la testa in avanti.",
+      "fix": "Collo dritto, sguardo avanti."
+    }
+  ],
+  "cue": "Spalle alle orecchie, dritte, niente cerchi.",
+  "feel": "Lavoro alla base del collo e sopra le spalle.",
+  "stop": "Fermati se senti dolore al collo.",
+  "sources": [
+    "ace-shrug",
+    "ace-shrug-db"
+  ],
+  "reviewedBy": null
+}

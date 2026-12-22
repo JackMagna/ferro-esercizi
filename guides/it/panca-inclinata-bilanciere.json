@@ -1,0 +1,48 @@
+{
+  "id": "panca-inclinata-bilanciere",
+  "name": "Panca inclinata con bilanciere",
+  "aliases": [
+    "panca inclinata",
+    "panca inclinata bilanciere",
+    "incline bench press",
+    "distensioni su panca inclinata"
+  ],
+  "libraryIds": [
+    "Barbell_Incline_Bench_Press_-_Medium_Grip"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Parte alta del petto, spalle anteriori, tricipiti",
+  "setup": [
+    "Inclina lo schienale tra 30 e 45 gradi.",
+    "Sdraiati con gli occhi sotto il bilanciere, piedi ben appoggiati a terra.",
+    "Presa poco più larga delle spalle, scapole strette e abbassate contro lo schienale."
+  ],
+  "steps": [
+    "Stacca il bilanciere e portalo sopra le spalle a braccia distese.",
+    "Scendi lentamente fino a sfiorare la parte alta del petto, sotto le clavicole.",
+    "Gomiti a circa 45-60 gradi dal busto, polsi dritti sopra i gomiti.",
+    "Spingi in alto e un po' indietro, fino a braccia quasi distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Schienale troppo alto, quasi verticale.",
+      "fix": "Oltre 45 gradi lavorano soprattutto le spalle: abbassalo."
+    },
+    {
+      "error": "Bacino che si stacca dalla panca per spingere di più.",
+      "fix": "Glutei sempre appoggiati: se non ci riesci, il carico è troppo alto."
+    },
+    {
+      "error": "Bilanciere che scende sul collo o a metà petto.",
+      "fix": "Punta alla parte alta del petto, sotto le clavicole."
+    }
+  ],
+  "cue": "Scapole strette, barra sotto le clavicole.",
+  "feel": "Lavoro nella parte alta del petto e davanti alle spalle.",
+  "stop": "Fermati se senti dolore dentro la spalla.",
+  "sources": [
+    "ace-incline",
+    "ace-bbpress"
+  ],
+  "reviewedBy": null
+}

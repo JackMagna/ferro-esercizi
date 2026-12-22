@@ -166,5 +166,157 @@
   "ace-pushdown": {
     "title": "ACE, Triceps Pushdowns",
     "url": "https://www.acefitness.org/resources/everyone/exercise-library/185/triceps-pushdowns"
+  },
+  "ace-cgbp": {
+    "title": "ACE, Close-grip Bench Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/311/close-grip-bench-press/"
+  },
+  "ace-bbpress": {
+    "title": "ACE, Chest Press con bilanciere",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/5/chest-press/"
+  },
+  "ace-incline": {
+    "title": "ACE, Incline Chest Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/"
+  },
+  "ace-fly": {
+    "title": "ACE, Lying Chest Fly",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/21/lying-chest-fly/"
+  },
+  "ace-cablefly": {
+    "title": "ACE, Standing Incline Cable Flyes",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/163/standing-incline-cable-flyes/"
+  },
+  "ace-revfly": {
+    "title": "ACE, Incline Reverse Fly",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/34/incline-reverse-fly/"
+  },
+  "ace-front": {
+    "title": "ACE, Front Raise",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/54/front-raise/"
+  },
+  "ace-shrug": {
+    "title": "ACE, Shrug (bilanciere)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/72/shrug/"
+  },
+  "ace-shrug-db": {
+    "title": "ACE, Standing Shrug (manubri)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/75/standing-shrug/"
+  },
+  "ace-pullover": {
+    "title": "ACE, Lying Pullovers",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/37/lying-pullovers/"
+  },
+  "ace-sapress": {
+    "title": "ACE, Straight Arm Pressdown",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/334/straight-arm-pressdown/"
+  },
+  "ace-curl": {
+    "title": "ACE, Bicep Curl",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/70/bicep-curl/"
+  },
+  "ace-biceps-study": {
+    "title": "ACE, Building Better Biceps (studio sugli esercizi per i bicipiti)",
+    "url": "https://www.acefitness.org/resources/pros/expert-articles/9033/building-better-biceps-evidence-based-exercises-for-strength-and-function"
+  },
+  "ace-tri-lying": {
+    "title": "ACE, Lying Barbell Triceps Extensions",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/36/lying-barbell-triceps-extensions/"
+  },
+  "ace-tri-ext": {
+    "title": "ACE, Triceps Extension",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/74/triceps-extension/"
+  },
+  "ace-kickback": {
+    "title": "ACE, Triceps Kickback",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/55/triceps-kickback/"
+  },
+  "ace-frontsquat": {
+    "title": "ACE, Front Squat",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/22/front-squat/"
+  },
+  "ace-stepup": {
+    "title": "ACE, Step-up",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/"
+  },
+  "ace-bulgarian": {
+    "title": "ACE, Bulgarian Split Squat",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/366/bulgarian-split-squat/"
+  },
+  "ace-swing": {
+    "title": "ACE, Swing (kettlebell)",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/391/swing/"
+  },
+  "ace-crunch": {
+    "title": "ACE, Crunch",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/"
+  },
+  "ace-revcrunch": {
+    "title": "ACE, Reverse Crunch",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/76/reverse-crunch/"
+  },
+  "ace-sideplank": {
+    "title": "ACE, Side Plank with Straight Leg",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/101/side-plank-with-straight-leg/"
+  },
+  "ace-rollout": {
+    "title": "ACE, Roll Out",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/309/roll-out/"
+  },
+  "ace-russian": {
+    "title": "ACE, Russian Twist",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/65/russian-twist/"
+  },
+  "ace-mountain": {
+    "title": "ACE, Mountain Climbers",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/258/mountain-climbers/"
+  },
+  "ace-shpress": {
+    "title": "ACE, Seated Shoulder Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/186/seated-shoulder-press/"
+  },
+  "nasm-benchdips": {
+    "title": "NASM, Bench Dips",
+    "url": "https://www.nasm.org/resource-center/exercise-library/bench-dips"
+  },
+  "nasm-goodmorning": {
+    "title": "NASM, Good Mornings",
+    "url": "https://www.nasm.org/resource-center/exercise-library/good-mornings"
+  },
+  "nsca-upright": {
+    "title": "NSCA, Exercise Technique Manual for Resistance Training: Upright Row (estratto Human Kinetics)",
+    "url": "https://us.humankinetics.com/blogs/excerpt/upright-row"
+  },
+  "nsca-sumo": {
+    "title": "NSCA, The Deadlift and Its Application to Overall Performance (stacco sumo)",
+    "url": "https://www.nsca.com/education/articles/tsac-report/the-deadlift-and-its-application-to-overall-performance"
+  },
+  "catalyst-hlr": {
+    "title": "Catalyst Athletics, Hanging Leg Raise",
+    "url": "https://www.catalystathletics.com/exercise/45/Hanging-Leg-Raise"
+  },
+  "catalyst-incrow": {
+    "title": "Catalyst Athletics, Dumbbell Incline Bench Row",
+    "url": "https://www.catalystathletics.com/exercise/824/Dumbbell-Incline-Bench-Row"
+  },
+  "puregym-incrow": {
+    "title": "PureGym, Incline Row (rematore con petto appoggiato)",
+    "url": "https://www.puregym.com/exercises/back/rows/incline-row"
+  },
+  "puregym-decline": {
+    "title": "PureGym, Decline Dumbbell Bench Press",
+    "url": "https://www.puregym.com/exercises/chest/bench-press/decline-dumbbell-bench-press"
+  },
+  "exrx-cablecrunch": {
+    "title": "ExRx.net, Cable Kneeling Crunch",
+    "url": "https://exrx.net/WeightExercises/RectusAbdominis/CBKneelingCrunch"
+  },
+  "exrx-inclinepress": {
+    "title": "ExRx.net, Lever Incline Chest Press",
+    "url": "https://exrx.net/WeightExercises/PectoralClavicular/LVInclineChestPress"
+  },
+  "barbend-arnold": {
+    "title": "BarBend, How to Do the Arnold Press",
+    "url": "https://barbend.com/arnold-press"
   }
 }

@@ -1,0 +1,45 @@
+{
+  "id": "squat-manubri",
+  "name": "Squat con manubri",
+  "aliases": [
+    "squat manubri",
+    "squat con manubri",
+    "dumbbell squat"
+  ],
+  "libraryIds": [
+    "Dumbbell_Squat"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Cosce, glutei",
+  "setup": [
+    "In piedi, un manubrio per mano ai fianchi, palmi verso di te.",
+    "Piedi alla larghezza delle spalle, punte appena aperte.",
+    "Petto alto, scapole indietro."
+  ],
+  "steps": [
+    "Spingi le anche indietro e piega le ginocchia.",
+    "Scendi finché le cosce sono circa parallele a terra, schiena dritta.",
+    "Spingi con tutto il piede e torna su."
+  ],
+  "mistakes": [
+    {
+      "error": "Ginocchia che cadono verso l'interno.",
+      "fix": "Seguono la direzione delle punte."
+    },
+    {
+      "error": "Talloni che si staccano.",
+      "fix": "Peso su tutto il piede."
+    },
+    {
+      "error": "Spalle tirate in avanti dai manubri.",
+      "fix": "Braccia rilassate ai fianchi, spalle indietro."
+    }
+  ],
+  "cue": "Anche indietro, petto alto, ginocchia fuori.",
+  "feel": "Lavoro nelle cosce e nei glutei.",
+  "stop": "Fermati se senti dolore alle ginocchia.",
+  "sources": [
+    "ace-squat"
+  ],
+  "reviewedBy": null
+}

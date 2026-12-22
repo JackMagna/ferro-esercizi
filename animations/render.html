@@ -17,13 +17,20 @@ const W = Number(q.get('w') || 540), H = Number(q.get('h') || 540);
 const ALL = (await import('./scenes/index.js')).default;
 window.SCENE_IDS = Object.keys(ALL);
 const mod = ALL[q.get('scene')] ?? Object.values(ALL)[0];
+// Sovracampionamento: si disegna a SS volte la misura e si riduce, per bordi più puliti.
+const SS = Number(q.get('ss') || 2);
 const gl = document.getElementById('gl');
-gl.width = W; gl.height = H;
-const st = stage(gl, { width: W, height: H, camera: mod.camera, target: mod.target });
+gl.width = W * SS; gl.height = H * SS;
+const st = stage(gl, { width: W * SS, height: H * SS, camera: mod.camera, target: mod.target });
+const out = document.createElement('canvas');
+out.width = W; out.height = H;
+const ox = out.getContext('2d');
+ox.imageSmoothingQuality = 'high';
+const shrink = (ctx) => { ctx.imageSmoothingQuality = 'high'; ctx.drawImage(gl, 0, 0, W, H); };
 const sc = mod.build(st);
 
 window.SCENE = { id: mod.id, duration: mod.duration };
-window.frameAt = (t) => { sc.update(t); st.render(); return gl.toDataURL('image/png'); };
+window.frameAt = (t) => { sc.update(t); st.render(); shrink(ox); return out.toDataURL('image/png'); };
 
 /** Disegno della posizione di partenza: fotogramma fermo con i numeri dei passi di «setup». */
 window.still = () => {
@@ -32,10 +39,10 @@ window.still = () => {
   const c = document.getElementById('still');
   c.width = W; c.height = H;
   const x = c.getContext('2d');
-  x.drawImage(gl, 0, 0);
+  shrink(x);
   const r = Math.round(W * 0.03);
   for (const m of marks) {
-    const p = st.project(m.at);
+    const p0 = st.project(m.at), p = { x: p0.x / SS, y: p0.y / SS };
     x.beginPath(); x.arc(p.x, p.y, r, 0, Math.PI * 2);
     x.fillStyle = '#f0c33c'; x.fill();
     x.lineWidth = Math.max(2, r * 0.18); x.strokeStyle = '#2a2104'; x.stroke();

@@ -1,0 +1,46 @@
+{
+  "id": "step-up",
+  "name": "Step up",
+  "aliases": [
+    "step up",
+    "step-up",
+    "salite sul gradone",
+    "salite sulla panca"
+  ],
+  "libraryIds": [
+    "Dumbbell_Step_Ups"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Cosce, glutei",
+  "setup": [
+    "Un rialzo stabile all'altezza del ginocchio o poco più basso.",
+    "In piedi davanti, un manubrio per mano ai fianchi."
+  ],
+  "steps": [
+    "Appoggia tutto il piede sul rialzo.",
+    "Spingi con quella gamba e sali, portando su l'altro piede.",
+    "Scendi lentamente con l'altro piede per primo.",
+    "Alterna le gambe o finisci le ripetizioni da un lato."
+  ],
+  "mistakes": [
+    {
+      "error": "Spingere con il piede rimasto a terra.",
+      "fix": "Lavora la gamba sul rialzo: l'altra accompagna."
+    },
+    {
+      "error": "Ginocchio che cade verso l'interno.",
+      "fix": "Ginocchio in linea con il secondo dito del piede."
+    },
+    {
+      "error": "Rialzo troppo alto.",
+      "fix": "Comincia basso: la coscia non deve superare l'orizzontale."
+    }
+  ],
+  "cue": "Tutto il piede sul rialzo, spingi con quella gamba.",
+  "feel": "Lavoro nella coscia e nel gluteo della gamba che sale.",
+  "stop": "Fermati se perdi l'equilibrio o senti dolore al ginocchio.",
+  "sources": [
+    "ace-stepup"
+  ],
+  "reviewedBy": null
+}

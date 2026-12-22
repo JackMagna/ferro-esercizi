@@ -1,0 +1,46 @@
+{
+  "id": "leg-raise-panca",
+  "name": "Sollevamento gambe su panca",
+  "aliases": [
+    "leg raise su panca",
+    "leg raise",
+    "sollevamento gambe",
+    "alzate gambe a terra",
+    "leg raise sdraiato"
+  ],
+  "libraryIds": [
+    "Flat_Bench_Lying_Leg_Raise"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, flessori dell'anca",
+  "setup": [
+    "Sdraiati sulla panca e tieni il bordo dietro la testa con le mani.",
+    "Gambe distese o appena piegate."
+  ],
+  "steps": [
+    "Solleva le gambe fino a portarle verticali.",
+    "Se riesci, stacca appena il bacino arrotolando l'addome.",
+    "Torna giù lentamente, senza toccare terra."
+  ],
+  "mistakes": [
+    {
+      "error": "Schiena che si inarca quando le gambe scendono.",
+      "fix": "Zona lombare appoggiata: se si stacca, piega le ginocchia o scendi meno."
+    },
+    {
+      "error": "Slancio con le gambe.",
+      "fix": "Su e giù lenti."
+    },
+    {
+      "error": "Trattenere il respiro.",
+      "fix": "Espira quando sali."
+    }
+  ],
+  "cue": "Lombare giù, gambe lente.",
+  "feel": "Lavoro nella parte bassa dell'addome.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "ace-revcrunch"
+  ],
+  "reviewedBy": null
+}

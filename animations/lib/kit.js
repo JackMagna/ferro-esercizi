@@ -174,3 +174,12 @@ export function placePad(m, center, dir, n) {
   m.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(nn, d, side));
   m.position.copy(center);
 }
+
+/** Ruota tutte le articolazioni attorno a pivot (quaternione q): per corpi fuori dal piano x-y. */
+export function turnBody(j, q, pivot, keys) {
+  const ks = keys ?? Object.keys(j).filter((k) => j[k] && j[k].isVector3 && !['up', 'front', 'side'].includes(k));
+  for (const k of ks) j[k] = j[k].clone().sub(pivot).applyQuaternion(q).add(pivot);
+  for (const k of ['up', 'front']) if (j[k]) j[k] = j[k].clone().applyQuaternion(q);
+  j.side = (j.side ?? V(0, 0, 1)).clone().applyQuaternion(q);
+  return j;
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mountain-climber",
+  "name": "Mountain climber",
+  "aliases": [
+    "mountain climber",
+    "mountain climbers",
+    "scalatore",
+    "corsa in plank"
+  ],
+  "libraryIds": [
+    "Mountain_Climbers"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, spalle, cosce",
+  "setup": [
+    "In posizione di piegamento: mani sotto le spalle, corpo dritto sulle punte.",
+    "Addome contratto."
+  ],
+  "steps": [
+    "Porta un ginocchio verso il petto.",
+    "Riportalo indietro e intanto porta avanti l'altro.",
+    "Alterna con ritmo, tenendo il bacino basso e fermo."
+  ],
+  "mistakes": [
+    {
+      "error": "Bacino che sale in alto.",
+      "fix": "Corpo dritto come in un plank."
+    },
+    {
+      "error": "Spalle dietro le mani.",
+      "fix": "Spalle sopra le mani."
+    },
+    {
+      "error": "Andare così veloce da perdere la posizione.",
+      "fix": "Rallenta finché tieni il bacino fermo."
+    }
+  ],
+  "cue": "Plank fermo, ginocchia al petto.",
+  "feel": "Lavoro nell'addome, fiato e cosce.",
+  "stop": "Fermati se senti dolore ai polsi o fiato corto anomalo.",
+  "sources": [
+    "ace-mountain"
+  ],
+  "reviewedBy": null
+}

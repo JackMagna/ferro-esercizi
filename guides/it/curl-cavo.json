@@ -1,0 +1,50 @@
+{
+  "id": "curl-cavo",
+  "name": "Curl al cavo",
+  "aliases": [
+    "curl al cavo",
+    "curl cavo",
+    "curl ai cavi",
+    "cable curl",
+    "hammer curl cavo",
+    "curl con corda"
+  ],
+  "libraryIds": [
+    "Standing_Biceps_Cable_Curl",
+    "Cable_Hammer_Curls_-_Rope_Attachment"
+  ],
+  "kind": "cavi",
+  "muscles": "Bicipiti, avambracci",
+  "setup": [
+    "Carrucola nella posizione più bassa, barra o corda.",
+    "In piedi davanti alla macchina, piedi alla larghezza delle anche, ginocchia morbide.",
+    "Braccia distese, gomiti vicini ai fianchi."
+  ],
+  "steps": [
+    "Piega i gomiti e porta la presa verso le spalle.",
+    "Tieni un istante in alto.",
+    "Torna giù lentamente fino a braccia quasi distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Gomiti che vanno avanti.",
+      "fix": "Restano fermi ai fianchi: si muove solo l'avambraccio."
+    },
+    {
+      "error": "Dondolare con la schiena.",
+      "fix": "Busto fermo, addome contratto."
+    },
+    {
+      "error": "Lasciare scendere il peso di colpo.",
+      "fix": "Discesa in 2-3 secondi."
+    }
+  ],
+  "cue": "Gomiti ai fianchi, sale solo l'avambraccio.",
+  "feel": "Lavoro davanti al braccio.",
+  "stop": "Fermati se senti dolore al gomito.",
+  "sources": [
+    "ace-biceps-study",
+    "ace-curl"
+  ],
+  "reviewedBy": null
+}

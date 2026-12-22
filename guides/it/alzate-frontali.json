@@ -1,0 +1,49 @@
+{
+  "id": "alzate-frontali",
+  "name": "Alzate frontali",
+  "aliases": [
+    "alzate frontali",
+    "front raise",
+    "alzate frontali manubri",
+    "alzate frontali al cavo",
+    "alzate frontali bilanciere"
+  ],
+  "libraryIds": [
+    "Front_Dumbbell_Raise",
+    "Front_Cable_Raise",
+    "Standing_Front_Barbell_Raise_Over_Head"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Spalle anteriori",
+  "setup": [
+    "In piedi, piedi alla larghezza delle anche, ginocchia morbide.",
+    "Manubri (o bilanciere, o maniglia del cavo) davanti alle cosce, palmi verso di te.",
+    "Addome contratto, spalle indietro e in basso."
+  ],
+  "steps": [
+    "Alza le braccia davanti a te, gomiti appena piegati.",
+    "Fermati all'altezza delle spalle.",
+    "Torna giù lentamente."
+  ],
+  "mistakes": [
+    {
+      "error": "Dare lo slancio con la schiena.",
+      "fix": "Busto fermo: se oscilli, il carico è troppo."
+    },
+    {
+      "error": "Salire molto sopra le spalle.",
+      "fix": "All'altezza delle spalle basta."
+    },
+    {
+      "error": "Spalle che salgono verso le orecchie.",
+      "fix": "Tienile basse."
+    }
+  ],
+  "cue": "Su fino alle spalle, busto fermo.",
+  "feel": "Lavoro davanti alle spalle.",
+  "stop": "Fermati se senti dolore davanti alla spalla.",
+  "sources": [
+    "ace-front"
+  ],
+  "reviewedBy": null
+}

@@ -1,0 +1,49 @@
+{
+  "id": "estensioni-tricipiti-sopra-testa",
+  "name": "Estensioni dei tricipiti sopra la testa",
+  "aliases": [
+    "estensioni sopra la testa",
+    "french press in piedi",
+    "overhead triceps extension",
+    "estensioni tricipiti manubrio",
+    "estensioni tricipiti cavo",
+    "french press seduto"
+  ],
+  "libraryIds": [
+    "Standing_Dumbbell_Triceps_Extension",
+    "Cable_Rope_Overhead_Triceps_Extension"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Tricipiti",
+  "setup": [
+    "In piedi o seduto, busto dritto, addome contratto.",
+    "Manubrio tenuto con due mani sopra la testa (o corda del cavo dietro la testa, di spalle alla macchina).",
+    "Gomiti che puntano in avanti o in alto, vicini alla testa."
+  ],
+  "steps": [
+    "Piega i gomiti e lascia scendere il peso dietro la testa.",
+    "Scendi finché senti allungare il retro del braccio.",
+    "Distendi i gomiti e torna su."
+  ],
+  "mistakes": [
+    {
+      "error": "Gomiti che si aprono di lato.",
+      "fix": "Tienili vicini alla testa."
+    },
+    {
+      "error": "Inarcare la schiena.",
+      "fix": "Addome contratto, costole giù."
+    },
+    {
+      "error": "Muovere le braccia invece degli avambracci.",
+      "fix": "Braccia ferme, si piegano solo i gomiti."
+    }
+  ],
+  "cue": "Gomiti vicini alla testa, piega solo lì.",
+  "feel": "Allungamento e lavoro dietro le braccia.",
+  "stop": "Fermati se senti dolore alla spalla o al gomito.",
+  "sources": [
+    "ace-tri-ext"
+  ],
+  "reviewedBy": null
+}

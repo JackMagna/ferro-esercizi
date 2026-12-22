@@ -1,0 +1,46 @@
+{
+  "id": "tirate-al-mento",
+  "name": "Tirate al mento",
+  "aliases": [
+    "tirate al mento",
+    "upright row",
+    "rematore in piedi",
+    "tirate al mento bilanciere"
+  ],
+  "libraryIds": [
+    "Upright_Barbell_Row"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Spalle, trapezi",
+  "setup": [
+    "In piedi, bilanciere davanti alle cosce a braccia distese.",
+    "Presa alla larghezza delle spalle o poco più, palmi verso di te.",
+    "Ginocchia morbide, busto dritto."
+  ],
+  "steps": [
+    "Tira il bilanciere in alto vicino al corpo, gomiti che salgono di lato.",
+    "Fermati quando i gomiti sono all'altezza delle spalle.",
+    "Torna giù lentamente."
+  ],
+  "mistakes": [
+    {
+      "error": "Presa molto stretta e bilanciere fino al mento.",
+      "fix": "Presa più larga e gomiti non oltre le spalle: così la spalla soffre meno."
+    },
+    {
+      "error": "Usare slancio con gambe e schiena.",
+      "fix": "Busto fermo, sale solo il bilanciere."
+    },
+    {
+      "error": "Bilanciere lontano dal corpo.",
+      "fix": "Sfiora la pancia e il petto mentre sale."
+    }
+  ],
+  "cue": "Gomiti in alto fino alle spalle, non oltre.",
+  "feel": "Lavoro sul lato delle spalle e alla base del collo.",
+  "stop": "Fermati se senti dolore o un pizzicore dentro la spalla.",
+  "sources": [
+    "nsca-upright"
+  ],
+  "reviewedBy": null
+}

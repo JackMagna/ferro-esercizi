@@ -9,7 +9,7 @@ const X = V(1, 0, 0);
 const Zv = V(0, 0, 1);
 
 /** Prima giù poi su (squat, stacco rumeno, panca): v=1 in basso. */
-const downUp = ({ start = 0.4, down = 2.0, bottom = 0.2, up = 1.1 } = {}) => [
+export const downUp = ({ start = 0.4, down = 2.0, bottom = 0.2, up = 1.1 } = {}) => [
   { name: 'partenza', dur: start, from: 0, to: 0, active: 0.3 },
   { name: 'giu', dur: down, from: 0, to: 1, active: 0.65 },
   { name: 'in basso', dur: bottom, from: 1, to: 1, active: 0.8 },
@@ -17,7 +17,7 @@ const downUp = ({ start = 0.4, down = 2.0, bottom = 0.2, up = 1.1 } = {}) => [
 ];
 
 /** Squat con bilanciere sulla schiena: il bacino si sposta per tenere la barra sopra barX. */
-function backSquat(k, { barX, lean, y, ankleX, width, splay }) {
+export function backSquat(k, { barX, lean, y, ankleX, width, splay }) {
   const l = lerp(lean[0], lean[1], k);
   const a = deg(l);
   const up = V(-Math.sin(a), Math.cos(a), 0), front = V(Math.cos(a), Math.sin(a), 0);
@@ -374,9 +374,9 @@ function pressScene(id, { incline, dumbbells, act }) {
   });
 }
 
-const bench1 = pressScene('panca-piana', { incline: false, dumbbells: false, act: (a) => ({ back: a, upperArm: a * 0.5 }) });
-const bench2 = pressScene('panca-manubri', { incline: false, dumbbells: true, act: (a) => ({ back: a, upperArm: a * 0.4 }) });
-const bench3 = pressScene('panca-inclinata-manubri', { incline: true, dumbbells: true, act: (a) => ({ back: a, upperArm: a * 0.5 }) });
+const bench1 = pressScene('panca-piana', { incline: false, dumbbells: false, act: (a) => ({ chest: a, upperArm: a * 0.5 }) });
+const bench2 = pressScene('panca-manubri', { incline: false, dumbbells: true, act: (a) => ({ chest: a, upperArm: a * 0.4 }) });
+const bench3 = pressScene('panca-inclinata-manubri', { incline: true, dumbbells: true, act: (a) => ({ chest: a, upperArm: a * 0.5 }) });
 
 const hipThrust = scene({
   id: 'hip-thrust',

@@ -1,0 +1,49 @@
+{
+  "id": "french-press",
+  "name": "French press",
+  "aliases": [
+    "french press",
+    "skull crusher",
+    "skullcrusher",
+    "estensioni tricipiti da sdraiato",
+    "french press bilanciere",
+    "french press manubri"
+  ],
+  "libraryIds": [
+    "EZ-Bar_Skullcrusher",
+    "Lying_Dumbbell_Tricep_Extension"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Tricipiti",
+  "setup": [
+    "Sdraiati sulla panca piana, piedi a terra.",
+    "Bilanciere (meglio quello sagomato) o manubri sopra il petto, braccia distese.",
+    "Inclina appena le braccia verso la testa."
+  ],
+  "steps": [
+    "Piega solo i gomiti e porta il peso verso la fronte o appena dietro la testa.",
+    "Tieni le braccia ferme e i gomiti stretti.",
+    "Distendi i gomiti e torna su."
+  ],
+  "mistakes": [
+    {
+      "error": "Gomiti che si aprono di lato.",
+      "fix": "Puntali verso il soffitto, larghi come le spalle."
+    },
+    {
+      "error": "Muovere anche le spalle, come una distensione.",
+      "fix": "Le braccia restano ferme: si muove solo l'avambraccio."
+    },
+    {
+      "error": "Scendere veloce verso la testa.",
+      "fix": "Scendi lento e controllato: il peso passa sopra il viso."
+    }
+  ],
+  "cue": "Braccia ferme, piega solo i gomiti.",
+  "feel": "Lavoro dietro le braccia.",
+  "stop": "Fermati se senti dolore al gomito.",
+  "sources": [
+    "ace-tri-lying"
+  ],
+  "reviewedBy": null
+}

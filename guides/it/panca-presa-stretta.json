@@ -1,0 +1,46 @@
+{
+  "id": "panca-presa-stretta",
+  "name": "Panca piana presa stretta",
+  "aliases": [
+    "panca presa stretta",
+    "distensioni presa stretta",
+    "close grip bench press",
+    "panca stretta"
+  ],
+  "libraryIds": [
+    "Close-Grip_Barbell_Bench_Press"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Tricipiti, petto, spalle anteriori",
+  "setup": [
+    "Sdraiati sulla panca piana con gli occhi sotto il bilanciere, piedi a terra.",
+    "Mani alla larghezza delle spalle, non più strette.",
+    "Scapole strette e abbassate contro la panca."
+  ],
+  "steps": [
+    "Stacca il bilanciere e portalo sopra le spalle.",
+    "Scendi lentamente verso la parte bassa del petto tenendo i gomiti vicini ai fianchi.",
+    "Spingi fino a braccia distese, senza staccare il bacino."
+  ],
+  "mistakes": [
+    {
+      "error": "Mani attaccate al centro del bilanciere.",
+      "fix": "Troppo strette caricano i polsi: mettile alla larghezza delle spalle."
+    },
+    {
+      "error": "Gomiti che si aprono di lato.",
+      "fix": "Tienili vicini al busto: così lavorano i tricipiti."
+    },
+    {
+      "error": "Polsi piegati all'indietro.",
+      "fix": "Polso dritto sopra il gomito, bilanciere sul palmo."
+    }
+  ],
+  "cue": "Mani larghe come le spalle, gomiti vicini.",
+  "feel": "Lavoro soprattutto dietro le braccia e al centro del petto.",
+  "stop": "Fermati se senti dolore ai polsi o ai gomiti.",
+  "sources": [
+    "ace-cgbp"
+  ],
+  "reviewedBy": null
+}

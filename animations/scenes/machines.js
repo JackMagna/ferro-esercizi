@@ -39,7 +39,7 @@ const chestPress = scene({
           h(s, z, p);
         }
         st.move(0.25 * k);
-        man.update(j, { back: act, upperArm: act * 0.6 });
+        man.update(j, { chest: act, upperArm: act * 0.6 });
       },
       markers: () => [
         { n: 1, at: j.shoulderL.clone().add(V(0.34, 0.02, 0.24)) },
@@ -160,11 +160,11 @@ function flyScene(id, { from, to, chestPad, lean, act }) {
   });
 }
 
-const pectoral = flyScene('pectoral-machine', { from: 10, to: 103, chestPad: false, lean: 6, act: (a) => ({ back: a, upperArm: a * 0.4 }) });
+const pectoral = flyScene('pectoral-machine', { from: 10, to: 103, chestPad: false, lean: 6, act: (a) => ({ chest: a, upperArm: a * 0.4 }) });
 const reverseFly = flyScene('reverse-fly-macchina', { from: 100, to: 2, chestPad: true, lean: -6, act: (a) => ({ upperArm: a, back: a * 0.7 }) });
 
 /** Braccia appoggiate su un cuscino inclinato (Scott): curl o tricipiti. */
-function scottScene(id, { armDown, from, to, act }) {
+export function scottScene(id, { armDown, from, to, act }) {
   return scene({
     id,
     phases: rep({ up: 0.9, hold: 0.45, down: 2.2 }),

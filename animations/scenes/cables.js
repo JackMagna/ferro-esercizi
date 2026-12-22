@@ -147,7 +147,7 @@ const crossover = scene({
           cs[s](j['hand' + s], pls[s]);
           towers[s].move(0.2 * k);
         }
-        man.update(j, { back: act, upperArm: act * 0.3 });
+        man.update(j, { chest: act, upperArm: act * 0.3 });
       },
       markers: () => [
         { n: 1, at: pls.L.clone().add(V(0.1, 0.1, -0.1)) },

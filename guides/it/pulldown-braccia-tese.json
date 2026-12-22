@@ -1,0 +1,46 @@
+{
+  "id": "pulldown-braccia-tese",
+  "name": "Pulldown a braccia tese",
+  "aliases": [
+    "pulldown braccia tese",
+    "straight arm pulldown",
+    "lat pulldown braccia tese",
+    "pullover al cavo"
+  ],
+  "libraryIds": [
+    "Straight-Arm_Pulldown"
+  ],
+  "kind": "cavi",
+  "muscles": "Dorsali",
+  "setup": [
+    "Carrucola in alto, barra dritta o corda.",
+    "In piedi davanti alla macchina, un passo indietro, busto appena inclinato in avanti.",
+    "Braccia distese in alto e avanti, gomiti appena piegati."
+  ],
+  "steps": [
+    "Porta la barra verso le cosce con un arco, braccia tese.",
+    "Tieni un istante stringendo i dorsali.",
+    "Torna su lentamente con lo stesso arco."
+  ],
+  "mistakes": [
+    {
+      "error": "Piegare i gomiti e spingere giù come un pushdown.",
+      "fix": "Braccia tese: si muove solo la spalla."
+    },
+    {
+      "error": "Piegarsi in avanti per aiutarti.",
+      "fix": "Busto fermo nella stessa inclinazione."
+    },
+    {
+      "error": "Spalle che salgono quando torni su.",
+      "fix": "Spalle basse anche in alto."
+    }
+  ],
+  "cue": "Braccia tese, arco fino alle cosce.",
+  "feel": "Lavoro sui lati della schiena.",
+  "stop": "Fermati se senti dolore alla spalla.",
+  "sources": [
+    "ace-sapress"
+  ],
+  "reviewedBy": null
+}

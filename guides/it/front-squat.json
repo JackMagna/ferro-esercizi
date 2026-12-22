@@ -1,0 +1,47 @@
+{
+  "id": "front-squat",
+  "name": "Front squat",
+  "aliases": [
+    "front squat",
+    "squat frontale",
+    "squat con bilanciere davanti"
+  ],
+  "libraryIds": [
+    "Front_Barbell_Squat"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Cosce (quadricipiti), glutei, addome",
+  "setup": [
+    "Bilanciere sul rack poco sotto le spalle.",
+    "Appoggialo davanti alle spalle, sopra le clavicole, gomiti alti e in avanti.",
+    "Piedi alla larghezza delle spalle, punte appena aperte."
+  ],
+  "steps": [
+    "Scendi piegando anche e ginocchia, busto più dritto possibile.",
+    "Gomiti sempre alti, ginocchia nella direzione delle punte.",
+    "Scendi finché riesci a tenere la schiena dritta.",
+    "Spingi con tutto il piede e torna su."
+  ],
+  "mistakes": [
+    {
+      "error": "Gomiti che scendono.",
+      "fix": "Gomiti alti: se scendono, il bilanciere rotola avanti."
+    },
+    {
+      "error": "Talloni che si staccano.",
+      "fix": "Peso su tutto il piede."
+    },
+    {
+      "error": "Busto che cade in avanti.",
+      "fix": "Petto alto, scendi meno se serve."
+    }
+  ],
+  "cue": "Gomiti alti, petto su.",
+  "feel": "Lavoro davanti alle cosce e nei glutei.",
+  "stop": "Fermati se senti dolore ai polsi, alle ginocchia o alla schiena.",
+  "sources": [
+    "ace-frontsquat",
+    "nsca-squat"
+  ],
+  "reviewedBy": null
+}

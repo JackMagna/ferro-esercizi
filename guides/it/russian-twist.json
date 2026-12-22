@@ -1,0 +1,45 @@
+{
+  "id": "russian-twist",
+  "name": "Russian twist",
+  "aliases": [
+    "russian twist",
+    "torsioni russe",
+    "twist russo",
+    "rotazioni del busto seduto"
+  ],
+  "libraryIds": [
+    "Russian_Twist"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Obliqui, addome",
+  "setup": [
+    "Seduto a terra, ginocchia piegate, talloni appoggiati (o sollevati per renderlo più difficile).",
+    "Busto inclinato indietro con la schiena dritta, mani unite davanti al petto (con o senza peso)."
+  ],
+  "steps": [
+    "Ruota il busto da un lato portando le mani verso il fianco.",
+    "Torna al centro e ruota dall'altro lato.",
+    "Movimento controllato, il bacino resta fermo."
+  ],
+  "mistakes": [
+    {
+      "error": "Schiena che si arrotonda.",
+      "fix": "Petto alto, schiena dritta."
+    },
+    {
+      "error": "Muovere solo le braccia.",
+      "fix": "Ruotano le spalle insieme alle mani."
+    },
+    {
+      "error": "Andare veloce.",
+      "fix": "Lento: ogni rotazione è una ripetizione."
+    }
+  ],
+  "cue": "Petto alto, ruotano le spalle.",
+  "feel": "Lavoro sui fianchi dell'addome.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "ace-russian"
+  ],
+  "reviewedBy": null
+}

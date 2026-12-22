@@ -1,0 +1,45 @@
+{
+  "id": "arnold-press",
+  "name": "Arnold press",
+  "aliases": [
+    "arnold press",
+    "lento arnold",
+    "distensioni arnold"
+  ],
+  "libraryIds": [
+    "Arnold_Dumbbell_Press"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Spalle, tricipiti",
+  "setup": [
+    "Siediti su una panca con lo schienale verticale, piedi a terra.",
+    "Un manubrio per mano davanti al viso, palmi verso di te, gomiti piegati e vicini."
+  ],
+  "steps": [
+    "Spingi in alto e intanto ruota i palmi in avanti.",
+    "Arriva sopra la testa a braccia quasi distese, palmi in avanti.",
+    "Torna giù lentamente ruotando i palmi di nuovo verso di te."
+  ],
+  "mistakes": [
+    {
+      "error": "Prima ruotare e poi spingere.",
+      "fix": "Rotazione e spinta insieme, in un solo movimento fluido."
+    },
+    {
+      "error": "Inarcare la schiena per spingere.",
+      "fix": "Schiena appoggiata, addome contratto."
+    },
+    {
+      "error": "Usare lo stesso carico del lento con manubri.",
+      "fix": "La rotazione lo rende più difficile: parti più leggero."
+    }
+  ],
+  "cue": "Ruota mentre spingi, schiena appoggiata.",
+  "feel": "Lavoro in tutta la spalla.",
+  "stop": "Fermati se senti dolore dentro la spalla durante la rotazione.",
+  "sources": [
+    "barbend-arnold",
+    "ace-shpress"
+  ],
+  "reviewedBy": null
+}

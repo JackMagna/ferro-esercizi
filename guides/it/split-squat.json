@@ -1,0 +1,49 @@
+{
+  "id": "split-squat",
+  "name": "Split squat con manubri",
+  "aliases": [
+    "split squat",
+    "squat bulgaro",
+    "affondi statici",
+    "bulgarian split squat",
+    "split squat manubri"
+  ],
+  "libraryIds": [
+    "Split_Squat_with_Dumbbells"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Cosce, glutei",
+  "setup": [
+    "Un manubrio per mano ai fianchi.",
+    "Fai un passo lungo: un piede avanti, l'altro dietro sulle punte (o appoggiato su una panca, nel bulgaro).",
+    "Busto dritto, addome contratto."
+  ],
+  "steps": [
+    "Scendi in verticale piegando entrambe le ginocchia.",
+    "Fermati quando il ginocchio dietro sfiora il pavimento.",
+    "Spingi con il piede davanti e torna su.",
+    "Finisci le ripetizioni e cambia gamba."
+  ],
+  "mistakes": [
+    {
+      "error": "Passo troppo corto.",
+      "fix": "Allunga il passo: il ginocchio davanti resta sopra il piede."
+    },
+    {
+      "error": "Ginocchio davanti che cade verso l'interno.",
+      "fix": "Ginocchio in linea con il piede."
+    },
+    {
+      "error": "Busto che si piega in avanti.",
+      "fix": "Scendi dritto come un ascensore."
+    }
+  ],
+  "cue": "Giù dritto come un ascensore.",
+  "feel": "Lavoro nella coscia e nel gluteo della gamba davanti.",
+  "stop": "Fermati se senti dolore al ginocchio.",
+  "sources": [
+    "ace-bulgarian",
+    "ace-lunge"
+  ],
+  "reviewedBy": null
+}

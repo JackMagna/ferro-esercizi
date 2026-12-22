@@ -1,0 +1,47 @@
+{
+  "id": "kickback",
+  "name": "Kickback per i tricipiti",
+  "aliases": [
+    "kickback",
+    "kick back",
+    "tricipiti kickback",
+    "estensioni a busto flesso"
+  ],
+  "libraryIds": [
+    "Tricep_Dumbbell_Kickback"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Tricipiti",
+  "setup": [
+    "Appoggia mano e ginocchio su una panca, oppure piega il busto in avanti con un piede avanti.",
+    "Manubrio nell'altra mano, braccio parallelo al busto, gomito piegato a 90 gradi.",
+    "Schiena dritta, collo in linea."
+  ],
+  "steps": [
+    "Distendi il gomito portando il manubrio indietro.",
+    "Tieni un istante a braccio disteso.",
+    "Torna lentamente a 90 gradi.",
+    "Finisci le ripetizioni e cambia braccio."
+  ],
+  "mistakes": [
+    {
+      "error": "Gomito che scende mentre distendi.",
+      "fix": "Il braccio resta fermo vicino al fianco."
+    },
+    {
+      "error": "Dare lo slancio.",
+      "fix": "Carico leggero e movimento lento."
+    },
+    {
+      "error": "Schiena che si arrotonda.",
+      "fix": "Schiena dritta, addome contratto."
+    }
+  ],
+  "cue": "Braccio fermo, distendi solo l'avambraccio.",
+  "feel": "Lavoro dietro il braccio.",
+  "stop": "Fermati se senti dolore al gomito.",
+  "sources": [
+    "ace-kickback"
+  ],
+  "reviewedBy": null
+}
