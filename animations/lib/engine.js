@@ -159,39 +159,41 @@ const SHOE = 0x33373d;
 /**
  * Manichino: arti con il profilo dei muscoli, tronco modellato, mani, scarpe e testa con il mento.
  * update(j, act) riceve le posizioni delle articolazioni e l'intensità dei gruppi muscolari
- * (thigh, shin, glutes, core, back, chest, upperArm, forearm, …).
+ * (thigh, shin, glutes, core, back, chest, upperArm, forearm, …);
+ * per gli arti si può indicare un lato solo, per esempio upperArmL.
  */
 export function mannequin() {
   const group = new THREE.Group();
   const mats = {};
-  const matFor = (area, color = PALETTE.body) => {
-    const key = area + ':' + color;
-    if (!mats[key]) { mats[key] = material(color, 0.52); mats[key].userData = { area, color }; }
+  const matFor = (area, color = PALETTE.body, side = '') => {
+    const key = area + side + ':' + color;
+    if (!mats[key]) { mats[key] = material(color, 0.52); mats[key].userData = { area, color, side }; }
     return mats[key];
   };
   const sph = new THREE.SphereGeometry(1, 28, 18);
   const add = (m) => { m.castShadow = true; m.receiveShadow = true; group.add(m); return m; };
 
   const limbs = [];
-  const limb = (a, b, radii, area, { color, joints = [true, true] } = {}) => {
-    const m = add(new THREE.Mesh(limbGeometry(radii), matFor(area, color)));
+  const limb = (a, b, radii, area, { color, joints = [true, true], side = '' } = {}) => {
+    const mat = matFor(area, color, side);
+    const m = add(new THREE.Mesh(limbGeometry(radii), mat));
     const ends = [];
-    if (joints[0]) { const s = add(new THREE.Mesh(sph, matFor(area, color))); s.scale.setScalar(radii[0]); ends.push([s, a]); }
-    if (joints[1]) { const s = add(new THREE.Mesh(sph, matFor(area, color))); s.scale.setScalar(radii.at(-1)); ends.push([s, b]); }
+    if (joints[0]) { const s = add(new THREE.Mesh(sph, mat)); s.scale.setScalar(radii[0]); ends.push([s, a]); }
+    if (joints[1]) { const s = add(new THREE.Mesh(sph, mat)); s.scale.setScalar(radii.at(-1)); ends.push([s, b]); }
     limbs.push({ a, b, m, ends });
   };
   for (const s of ['L', 'R']) {
-    limb('hip' + s, 'knee' + s, [0.08, 0.083, 0.077, 0.066, 0.056, 0.05], 'thigh', { joints: [false, true] });
-    limb('knee' + s, 'ankle' + s, [0.05, 0.054, 0.056, 0.047, 0.037, 0.031, 0.03], 'shin', { joints: [false, true] });
+    limb('hip' + s, 'knee' + s, [0.08, 0.083, 0.077, 0.066, 0.056, 0.05], 'thigh', { joints: [false, true], side: s });
+    limb('knee' + s, 'ankle' + s, [0.05, 0.054, 0.056, 0.047, 0.037, 0.031, 0.03], 'shin', { joints: [false, true], side: s });
     limb('heel' + s, 'toe' + s, [0.03, 0.04, 0.043, 0.042, 0.036, 0.024], 'foot', { color: SHOE });
-    limb('shoulder' + s, 'elbow' + s, [0.05, 0.047, 0.049, 0.045, 0.038, 0.036], 'upperArm', { joints: [false, true] });
-    limb('elbow' + s, 'wrist' + s, [0.036, 0.042, 0.04, 0.033, 0.027, 0.024], 'forearm', { joints: [false, true] });
+    limb('shoulder' + s, 'elbow' + s, [0.05, 0.047, 0.049, 0.045, 0.038, 0.036], 'upperArm', { joints: [false, true], side: s });
+    limb('elbow' + s, 'wrist' + s, [0.036, 0.042, 0.04, 0.033, 0.027, 0.024], 'forearm', { joints: [false, true], side: s });
     limb('wrist' + s, 'hand' + s, [0.024, 0.031, 0.034, 0.033, 0.026], 'hand', { joints: [false, true] });
   }
   limb('neck', 'neckTop', [0.047, 0.044, 0.042, 0.044], 'neck', { joints: [false, false] });
 
   // Spalle (deltoidi): seguono il braccio, colorate con il braccio.
-  const delts = ['L', 'R'].map((s) => ({ s, m: add(new THREE.Mesh(sph, matFor('upperArm'))) }));
+  const delts = ['L', 'R'].map((s) => ({ s, m: add(new THREE.Mesh(sph, matFor('upperArm', PALETTE.body, s))) }));
 
   const T = torsoGeometry();
   const torsoMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.52, vertexColors: true });
@@ -215,7 +217,8 @@ export function mannequin() {
 
   function update(j, act = {}) {
     for (const mat of Object.values(mats)) {
-      const k = clamp(act[mat.userData.area] ?? 0);
+      const { area, side } = mat.userData;
+      const k = clamp(side && act[area + side] != null ? act[area + side] : act[area] ?? 0);
       mat.color.setHex(mat.userData.color).lerp(hot, k * 0.85);
       mat.emissive.setHex(PALETTE.active).multiplyScalar(k * 0.12);
     }
