@@ -1,0 +1,49 @@
+{
+  "id": "croci-cavi-basse",
+  "name": "Croci ai cavi dal basso",
+  "aliases": [
+    "croci cavi basse",
+    "croci ai cavi dal basso",
+    "croci cavi bassi",
+    "low cable crossover",
+    "croci cavi su panca"
+  ],
+  "libraryIds": [
+    "Low_Cable_Crossover",
+    "Flat_Bench_Cable_Flyes"
+  ],
+  "kind": "cavi",
+  "muscles": "Parte alta del petto, spalle anteriori",
+  "setup": [
+    "Porta le carrucole nella posizione più bassa e prendi una maniglia per mano.",
+    "Fai un passo avanti, piedi sfalsati o alla larghezza delle anche, busto dritto.",
+    "Braccia in basso e un po' dietro di te, gomiti appena piegati, palmi in avanti."
+  ],
+  "steps": [
+    "Porta le mani in alto e in avanti ad arco, fino all'altezza del petto.",
+    "Tieni un istante stringendo il petto.",
+    "Torna lentamente con lo stesso arco, senza lasciar cadere le braccia."
+  ],
+  "mistakes": [
+    {
+      "error": "Piegare i gomiti e tirare come in un curl.",
+      "fix": "Gomiti appena piegati e fermi: si muove solo la spalla."
+    },
+    {
+      "error": "Inarcare la schiena per alzare di più.",
+      "fix": "Addome contratto, busto fermo."
+    },
+    {
+      "error": "Mani che salgono sopra la testa.",
+      "fix": "Fermati all'altezza del petto."
+    }
+  ],
+  "cue": "Dal basso all'altezza del petto, gomiti fermi.",
+  "feel": "Lavoro nella parte alta del petto.",
+  "stop": "Fermati se senti dolore davanti alla spalla.",
+  "sources": [
+    "ace-cablefly",
+    "ace-fly"
+  ],
+  "reviewedBy": null
+}

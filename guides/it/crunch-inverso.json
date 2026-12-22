@@ -1,0 +1,45 @@
+{
+  "id": "crunch-inverso",
+  "name": "Crunch inverso",
+  "aliases": [
+    "crunch inverso",
+    "reverse crunch",
+    "crunch inverso su panca declinata"
+  ],
+  "libraryIds": [
+    "Reverse_Crunch",
+    "Decline_Reverse_Crunch"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome (parte bassa)",
+  "setup": [
+    "Sdraiati sulla schiena, braccia lungo i fianchi o mani dietro la testa che tengono la panca.",
+    "Ginocchia piegate a 90 gradi, cosce verticali."
+  ],
+  "steps": [
+    "Arrotola il bacino e porta le ginocchia verso il petto, staccando i glutei.",
+    "Tieni un istante.",
+    "Torna giù lentamente senza far cadere le gambe."
+  ],
+  "mistakes": [
+    {
+      "error": "Dare lo slancio con le gambe.",
+      "fix": "Movimento piccolo e lento: lavora l'addome."
+    },
+    {
+      "error": "Spingere con le mani a terra.",
+      "fix": "Mani rilassate."
+    },
+    {
+      "error": "Inarcare la schiena quando torni giù.",
+      "fix": "Zona lombare sempre appoggiata."
+    }
+  ],
+  "cue": "Arrotola il bacino, lento.",
+  "feel": "Lavoro nella parte bassa dell'addome.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "ace-revcrunch"
+  ],
+  "reviewedBy": null
+}

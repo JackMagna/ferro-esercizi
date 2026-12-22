@@ -1,0 +1,47 @@
+{
+  "id": "curl-panca-scott",
+  "name": "Curl alla panca Scott",
+  "aliases": [
+    "panca scott",
+    "curl panca scott",
+    "preacher curl",
+    "curl scott",
+    "curl al leggio"
+  ],
+  "libraryIds": [
+    "Preacher_Curl"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Bicipiti",
+  "setup": [
+    "Regola il sedile in modo che le ascelle arrivino al bordo del cuscino.",
+    "Appoggia il retro delle braccia sul cuscino, bilanciere (o manubri) in mano, palmi in su."
+  ],
+  "steps": [
+    "Piega i gomiti e porta il peso verso le spalle.",
+    "Fermati prima che gli avambracci siano verticali.",
+    "Torna giù lentamente fino a braccia quasi distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Distendere del tutto e di colpo i gomiti in basso.",
+      "fix": "Scendi piano e lascia una leggera piega: in fondo il gomito è delicato."
+    },
+    {
+      "error": "Sollevare le braccia dal cuscino.",
+      "fix": "Braccia sempre appoggiate."
+    },
+    {
+      "error": "Sedile troppo basso o troppo alto.",
+      "fix": "Ascelle al bordo del cuscino."
+    }
+  ],
+  "cue": "Braccia sul cuscino, giù piano.",
+  "feel": "Lavoro davanti al braccio, soprattutto in basso.",
+  "stop": "Fermati se senti dolore al gomito in fondo alla discesa.",
+  "sources": [
+    "ace-biceps-study",
+    "ace-curl"
+  ],
+  "reviewedBy": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "rematore-panca-inclinata",
+  "name": "Rematore su panca inclinata",
+  "aliases": [
+    "rematore panca inclinata",
+    "rematore con petto appoggiato",
+    "chest supported row",
+    "incline row",
+    "rematore manubri panca"
+  ],
+  "libraryIds": [
+    "Dumbbell_Incline_Row"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Dorsali, muscoli tra le scapole, bicipiti",
+  "setup": [
+    "Schienale a circa 45 gradi.",
+    "Appoggia il petto sullo schienale, punte dei piedi a terra, un manubrio per mano a braccia distese."
+  ],
+  "steps": [
+    "Tira i gomiti indietro verso i fianchi, stringendo le scapole.",
+    "Tieni un istante in alto.",
+    "Torna giù lentamente fino a braccia distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Staccare il petto dallo schienale.",
+      "fix": "Petto sempre appoggiato: lavora la schiena, non lo slancio."
+    },
+    {
+      "error": "Tirare con le mani e i polsi.",
+      "fix": "Pensa a portare indietro i gomiti."
+    },
+    {
+      "error": "Spalle che salgono verso le orecchie.",
+      "fix": "Spalle basse, scapole indietro."
+    }
+  ],
+  "cue": "Petto giù, gomiti indietro.",
+  "feel": "Lavoro al centro della schiena e sui dorsali.",
+  "stop": "Fermati se senti dolore alla spalla.",
+  "sources": [
+    "puregym-incrow",
+    "catalyst-incrow"
+  ],
+  "reviewedBy": null
+}

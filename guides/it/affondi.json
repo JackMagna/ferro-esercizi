@@ -8,7 +8,11 @@
     "affondi manubri"
   ],
   "libraryIds": [
-    "Dumbbell_Lunges"
+    "Dumbbell_Lunges",
+    "Barbell_Lunge",
+    "Bodyweight_Walking_Lunge",
+    "Barbell_Walking_Lunge",
+    "Dumbbell_Rear_Lunge"
   ],
   "kind": "pesi liberi",
   "muscles": "Quadricipiti, glutei, femorali",

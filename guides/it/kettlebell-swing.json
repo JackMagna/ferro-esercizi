@@ -1,0 +1,45 @@
+{
+  "id": "kettlebell-swing",
+  "name": "Kettlebell swing",
+  "aliases": [
+    "kettlebell swing",
+    "swing",
+    "swing kettlebell",
+    "slanci con kettlebell"
+  ],
+  "libraryIds": [
+    "One-Arm_Kettlebell_Swings"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Glutei, femorali, schiena, addome",
+  "setup": [
+    "Piedi alla larghezza delle spalle, kettlebell a terra un passo davanti.",
+    "Piega le anche, schiena dritta, e prendi la maniglia con una o due mani."
+  ],
+  "steps": [
+    "Porta la kettlebell indietro tra le gambe, come un passaggio da football.",
+    "Spingi forte le anche in avanti e stringi i glutei: la kettlebell sale da sola fino al petto.",
+    "Lasciala ricadere e accompagnala tra le gambe piegando le anche."
+  ],
+  "mistakes": [
+    {
+      "error": "Alzarla con le braccia.",
+      "fix": "La forza viene dalle anche: le braccia guidano soltanto."
+    },
+    {
+      "error": "Piegare tanto le ginocchia come in uno squat.",
+      "fix": "È un movimento di anche: ginocchia appena piegate."
+    },
+    {
+      "error": "Schiena che si arrotonda in basso.",
+      "fix": "Petto alto e schiena dritta anche quando la kettlebell passa tra le gambe."
+    }
+  ],
+  "cue": "Anche indietro, poi esplodi avanti.",
+  "feel": "Lavoro nei glutei e dietro le cosce.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "ace-swing"
+  ],
+  "reviewedBy": null
+}

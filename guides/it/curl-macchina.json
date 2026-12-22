@@ -8,7 +8,8 @@
     "preacher curl"
   ],
   "libraryIds": [
-    "Machine_Preacher_Curls"
+    "Machine_Preacher_Curls",
+    "Machine_Bicep_Curl"
   ],
   "kind": "macchina",
   "muscles": "Bicipiti",

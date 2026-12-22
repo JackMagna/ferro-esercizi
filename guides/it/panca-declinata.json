@@ -1,0 +1,48 @@
+{
+  "id": "panca-declinata",
+  "name": "Panca declinata",
+  "aliases": [
+    "panca declinata",
+    "decline bench press",
+    "panca declinata bilanciere",
+    "panca declinata manubri"
+  ],
+  "libraryIds": [
+    "Decline_Barbell_Bench_Press",
+    "Decline_Dumbbell_Bench_Press"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Parte bassa del petto, tricipiti, spalle anteriori",
+  "setup": [
+    "Panca declinata di 15-30 gradi, gambe bloccate sotto i rulli.",
+    "Sdraiati con gli occhi sotto il bilanciere (o con i manubri appoggiati sulle cosce).",
+    "Scapole strette e abbassate, presa poco più larga delle spalle."
+  ],
+  "steps": [
+    "Porta il peso sopra il petto a braccia distese.",
+    "Scendi lentamente fino alla parte bassa del petto, gomiti a circa 45 gradi.",
+    "Spingi in alto fino a braccia quasi distese, senza bloccare i gomiti."
+  ],
+  "mistakes": [
+    {
+      "error": "Partire con un carico come in panca piana.",
+      "fix": "A testa in giù il peso è più difficile da gestire: inizia leggero e fatti aiutare."
+    },
+    {
+      "error": "Gomiti larghi a 90 gradi.",
+      "fix": "Tienili a circa 45 gradi dal busto per proteggere le spalle."
+    },
+    {
+      "error": "Rimbalzare il peso sul petto.",
+      "fix": "Sfiora il petto e riparti con controllo."
+    }
+  ],
+  "cue": "Gambe bloccate, scendi piano sulla parte bassa del petto.",
+  "feel": "Lavoro nella parte bassa del petto e nei tricipiti.",
+  "stop": "Fermati se ti gira la testa a testa in giù o senti dolore alla spalla.",
+  "sources": [
+    "puregym-decline",
+    "ace-bbpress"
+  ],
+  "reviewedBy": null
+}

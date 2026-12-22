@@ -1,0 +1,45 @@
+{
+  "id": "good-morning",
+  "name": "Good morning",
+  "aliases": [
+    "good morning",
+    "goodmorning",
+    "buongiorno"
+  ],
+  "libraryIds": [
+    "Good_Morning"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Femorali, glutei, schiena bassa",
+  "setup": [
+    "Bilanciere sulla parte alta della schiena come nello squat, presa poco più larga delle spalle.",
+    "Piedi alla larghezza delle anche, ginocchia appena piegate.",
+    "Addome contratto, scapole strette."
+  ],
+  "steps": [
+    "Spingi le anche indietro e piega il busto in avanti con la schiena dritta.",
+    "Scendi finché senti allungare dietro le cosce, senza arrotondare la schiena.",
+    "Spingi le anche in avanti e torna in piedi."
+  ],
+  "mistakes": [
+    {
+      "error": "Schiena che si arrotonda per scendere di più.",
+      "fix": "Scendi solo finché resta dritta."
+    },
+    {
+      "error": "Ginocchia bloccate o troppo piegate.",
+      "fix": "Una leggera piega che resta uguale."
+    },
+    {
+      "error": "Partire con carichi pesanti.",
+      "fix": "Si fa bene anche leggero: impara prima il movimento."
+    }
+  ],
+  "cue": "Anche indietro, schiena dritta.",
+  "feel": "Allungamento dietro le cosce e lavoro nei glutei.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "nasm-goodmorning"
+  ],
+  "reviewedBy": null
+}

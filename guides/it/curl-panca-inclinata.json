@@ -1,0 +1,46 @@
+{
+  "id": "curl-panca-inclinata",
+  "name": "Curl su panca inclinata",
+  "aliases": [
+    "curl panca inclinata",
+    "curl inclinato",
+    "incline curl",
+    "curl su panca inclinata"
+  ],
+  "libraryIds": [
+    "Incline_Dumbbell_Curl"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Bicipiti",
+  "setup": [
+    "Schienale inclinato a circa 45-60 gradi.",
+    "Siediti con la schiena appoggiata, un manubrio per mano, braccia che pendono verso terra, palmi in avanti."
+  ],
+  "steps": [
+    "Piega i gomiti e porta i manubri verso le spalle, tenendo le braccia ferme.",
+    "Tieni un istante in alto.",
+    "Torna giù lentamente fino a braccia distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Portare i gomiti avanti mentre sali.",
+      "fix": "Gomiti fermi, puntati verso terra."
+    },
+    {
+      "error": "Staccare la schiena dallo schienale.",
+      "fix": "Schiena e testa appoggiate."
+    },
+    {
+      "error": "Usare lo stesso peso del curl in piedi.",
+      "fix": "Qui il bicipite parte allungato: usa manubri più leggeri."
+    }
+  ],
+  "cue": "Braccia giù e ferme, sale solo l'avambraccio.",
+  "feel": "Allungamento e lavoro davanti al braccio.",
+  "stop": "Fermati se senti dolore davanti alla spalla.",
+  "sources": [
+    "ace-biceps-study",
+    "ace-curl"
+  ],
+  "reviewedBy": null
+}

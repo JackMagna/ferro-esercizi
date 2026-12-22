@@ -1,0 +1,47 @@
+{
+  "id": "dip-panca",
+  "name": "Dip alla panca",
+  "aliases": [
+    "dip alla panca",
+    "dip su panca",
+    "bench dips",
+    "tricipiti alla panca",
+    "piegamenti dietro sulla panca"
+  ],
+  "libraryIds": [
+    "Bench_Dips"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Tricipiti, spalle anteriori, petto",
+  "setup": [
+    "Siediti sul bordo di una panca e appoggia le mani accanto ai fianchi, larghe come le spalle.",
+    "Sposta il bacino appena fuori dalla panca, gambe piegate a 90 gradi (più difficile a gambe distese).",
+    "Scapole indietro e in basso, addome contratto."
+  ],
+  "steps": [
+    "Scendi piegando i gomiti, con la schiena vicina alla panca.",
+    "Fermati quando i gomiti sono piegati circa a 90 gradi.",
+    "Spingi sulle mani e torna su fino a braccia quasi distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Scendere troppo in basso.",
+      "fix": "Oltre i 90 gradi la spalla va in una posizione rischiosa: fermati prima."
+    },
+    {
+      "error": "Spalle che salgono verso le orecchie.",
+      "fix": "Tienile basse e lontane dalle orecchie."
+    },
+    {
+      "error": "Gomiti che si aprono di lato.",
+      "fix": "Gomiti che puntano indietro."
+    }
+  ],
+  "cue": "Schiena vicina alla panca, giù fino a 90 gradi.",
+  "feel": "Lavoro dietro le braccia.",
+  "stop": "Fermati se senti dolore davanti alla spalla.",
+  "sources": [
+    "nasm-benchdips"
+  ],
+  "reviewedBy": null
+}

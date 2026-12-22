@@ -1,0 +1,49 @@
+{
+  "id": "panca-multipower",
+  "name": "Panca al multipower",
+  "aliases": [
+    "panca multipower",
+    "panca al multipower",
+    "smith machine bench press",
+    "panca guidata",
+    "panca piana multipower"
+  ],
+  "libraryIds": [
+    "Smith_Machine_Bench_Press"
+  ],
+  "kind": "macchina",
+  "muscles": "Petto, spalle anteriori, tricipiti",
+  "setup": [
+    "Metti la panca sotto il bilanciere in modo che scenda a metà petto.",
+    "Regola i fermi di sicurezza poco sotto il punto in cui il bilanciere tocca il petto.",
+    "Presa poco più larga delle spalle, scapole strette, piedi a terra."
+  ],
+  "steps": [
+    "Ruota i polsi per sganciare il bilanciere.",
+    "Scendi lentamente fino a sfiorare la metà del petto, gomiti a circa 45 gradi.",
+    "Spingi fino a braccia quasi distese.",
+    "Alla fine ruota i polsi e aggancia il bilanciere al gancio più vicino."
+  ],
+  "mistakes": [
+    {
+      "error": "Panca nella posizione sbagliata, con la barra che scende sul collo o sulla pancia.",
+      "fix": "Prova prima a vuoto e sposta la panca finché la barra arriva a metà petto."
+    },
+    {
+      "error": "Allenarsi senza fermi di sicurezza.",
+      "fix": "Mettili sempre: se non ce la fai, la barra si ferma lì."
+    },
+    {
+      "error": "Gomiti larghi a 90 gradi.",
+      "fix": "Tienili a 45-60 gradi dal busto."
+    }
+  ],
+  "cue": "Prova a vuoto, fermi giù, barra a metà petto.",
+  "feel": "Lavoro nel petto e nei tricipiti.",
+  "stop": "Fermati se senti dolore dentro la spalla.",
+  "sources": [
+    "ace-bbpress",
+    "matrix-ultra"
+  ],
+  "reviewedBy": null
+}

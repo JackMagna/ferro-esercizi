@@ -1,0 +1,47 @@
+{
+  "id": "stacco-sumo",
+  "name": "Stacco sumo",
+  "aliases": [
+    "stacco sumo",
+    "sumo deadlift",
+    "stacco da terra sumo"
+  ],
+  "libraryIds": [
+    "Sumo_Deadlift"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Glutei, cosce (interno e davanti), femorali, schiena",
+  "setup": [
+    "Piedi molto più larghi delle spalle, punte aperte, tibie vicine al bilanciere.",
+    "Prendi il bilanciere con le mani tra le gambe, larghe come le spalle.",
+    "Petto alto, schiena dritta, ginocchia spinte in fuori sopra le punte."
+  ],
+  "steps": [
+    "Spingi il pavimento con i piedi e allarga le ginocchia.",
+    "Sali tenendo il bilanciere vicino alle gambe, anche e spalle insieme.",
+    "In piedi, stringi i glutei senza inarcare la schiena.",
+    "Torna giù con la stessa traiettoria."
+  ],
+  "mistakes": [
+    {
+      "error": "Ginocchia che cadono verso l'interno.",
+      "fix": "Spingile in fuori, nella direzione delle punte."
+    },
+    {
+      "error": "Anche che salgono prima delle spalle.",
+      "fix": "Anche e spalle salgono insieme."
+    },
+    {
+      "error": "Schiena che si arrotonda.",
+      "fix": "Petto alto e schiena neutra prima di tirare."
+    }
+  ],
+  "cue": "Allarga il pavimento, ginocchia fuori, petto alto.",
+  "feel": "Lavoro nei glutei e nelle cosce, schiena ferma.",
+  "stop": "Fermati se senti dolore lombare o all'inguine.",
+  "sources": [
+    "nsca-sumo",
+    "ace-deadlift"
+  ],
+  "reviewedBy": null
+}

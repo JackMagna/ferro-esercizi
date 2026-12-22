@@ -1,0 +1,50 @@
+{
+  "id": "crunch",
+  "name": "Crunch",
+  "aliases": [
+    "crunch",
+    "crunch a terra",
+    "addominali",
+    "crunch obliqui",
+    "crunch su panca declinata",
+    "crunch declinato"
+  ],
+  "libraryIds": [
+    "Crunches",
+    "Decline_Crunch",
+    "Oblique_Crunches"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome",
+  "setup": [
+    "Sdraiati sulla schiena, ginocchia piegate, piedi a terra.",
+    "Mani sul petto o ai lati della testa, senza tirare il collo."
+  ],
+  "steps": [
+    "Arrotola la parte alta della schiena e stacca le scapole da terra.",
+    "Tieni un istante stringendo l'addome.",
+    "Torna giù lentamente.",
+    "Per gli obliqui porta una spalla verso il ginocchio opposto."
+  ],
+  "mistakes": [
+    {
+      "error": "Tirare la testa con le mani.",
+      "fix": "Mani appoggiate e basta: sale il busto, non il collo."
+    },
+    {
+      "error": "Salire fino a sedersi.",
+      "fix": "Basta staccare le scapole: il lavoro è nell'addome."
+    },
+    {
+      "error": "Scendere di colpo.",
+      "fix": "Discesa lenta."
+    }
+  ],
+  "cue": "Arrotola, scapole su, collo morbido.",
+  "feel": "Lavoro nell'addome.",
+  "stop": "Fermati se senti dolore al collo o alla schiena.",
+  "sources": [
+    "ace-crunch"
+  ],
+  "reviewedBy": null
+}
