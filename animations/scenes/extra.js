@@ -415,7 +415,7 @@ const cableLateral = standScene('alzate-laterali-cavo', {
     c(j.handL, pl);
     tw.move(0.25 * k);
   },
-  act: (a) => ({ upperArm: a }),
+  act: (a) => ({ upperArmL: a, upperArmR: 0 }),
   marks: (j) => [{ n: 2, at: j.handL.clone().add(V(0.1, 0.05, 0.1)) }, { n: 3, at: j.elbowL.clone().add(V(0.08, 0.05, 0.08)) }],
 });
 
@@ -1165,8 +1165,8 @@ const russian = scene({
         j = torso(P, 42, { headTilt: 10 });
         for (const [s, z] of SIDES) leg(j, s, V(0.5, 0.09, z * 0.1), V(1, 0, 0), V(0.3, 1, z * 0.1));
         for (const [s, z] of SIDES) {
-          const w = j.chest.clone().addScaledVector(j.front, 0.32).addScaledVector(j.up, -0.08).add(V(0, 0, z * 0.03));
-          arm(j, s, w, w.clone().addScaledVector(j.front, 0.08), V(0, -1, z));
+          const w = j.chest.clone().addScaledVector(j.front, 0.4).addScaledVector(j.up, -0.06).add(V(0, 0, z * 0.04));
+          arm(j, s, w, w.clone().addScaledVector(j.front, 0.08), V(0, -0.6, z * 1.4));
         }
         const q = new THREE.Quaternion().setFromAxisAngle(j.up.clone(), deg(38 * v));
         turnBody(j, q, P, ['chest', 'neck', 'neckTop', 'head', 'shoulderL', 'shoulderR', 'elbowL', 'elbowR', 'wristL', 'wristR', 'handL', 'handR']);
@@ -1202,11 +1202,12 @@ const climber = scene({
     let j;
     return {
       pose(v, act) {
-        j = torso(P.clone().add(V(0, 0.02, 0)), lean, { headTilt: 0 });
+        j = torso(P.clone().add(V(0, 0.02 + 0.07 * Math.sin(Math.PI * v), 0)), lean, { headTilt: 0 });
         for (const [s, z] of SIDES) {
-          const f = s === 'L' ? v : 1 - v;
-          const ankle = A.clone().lerp(V(P.x - 0.02, 0.12, 0), f).add(V(0, 0.1 * Math.sin(Math.PI * f), 0)).setZ(z * 0.1);
-          leg(j, s, ankle, V(-0.25, -1, 0), V(lerp(0, 1, f), lerp(-1, -0.35, f), 0), V(-1, 0.25, 0));
+          const u = s === 'L' ? v : 1 - v;
+          const f = u < 0.5 ? 4 * u ** 3 : 1 - 4 * (1 - u) ** 3; // cambio rapido: le gambe passano in fretta dal centro
+          const ankle = A.clone().lerp(V(P.x - 0.02, 0.12, 0), f).add(V(0, 0.2 * Math.sin(Math.PI * f), 0)).setZ(z * 0.1);
+          leg(j, s, ankle, V(-0.25, -1, 0), V(lerp(0.2, 1, f), lerp(-1, -0.1, f), 0), V(-1, 0.25, 0));
           const w = V(hx, 0.08, z * 0.2);
           arm(j, s, w, w.clone().add(V(0.08, -0.04, 0)), V(-0.6, 0.4, z));
         }
