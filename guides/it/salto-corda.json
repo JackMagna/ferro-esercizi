@@ -1,0 +1,45 @@
+{
+  "id": "salto-corda",
+  "name": "Salto con la corda",
+  "aliases": [
+    "salto con la corda",
+    "salto della corda",
+    "jump rope",
+    "corda per saltare"
+  ],
+  "libraryIds": [
+    "Rope_Jumping"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Polpacci, gambe, spalle",
+  "setup": [
+    "Regola la corda: con un piede al centro, le maniglie arrivano circa alle ascelle.",
+    "Gomiti vicini ai fianchi, spalle rilassate, corda dietro i talloni."
+  ],
+  "steps": [
+    "Fai girare la corda con i polsi.",
+    "Fai salti bassi sull'avampiede, con le ginocchia morbide.",
+    "Tieni busto dritto, sguardo avanti e un ritmo regolare."
+  ],
+  "mistakes": [
+    {
+      "error": "Saltare troppo in alto.",
+      "fix": "Basta lo spazio per far passare la corda."
+    },
+    {
+      "error": "Girare con tutte le braccia.",
+      "fix": "Gomiti fermi, lavorano i polsi."
+    },
+    {
+      "error": "Atterrare sui talloni.",
+      "fix": "Resta sull'avampiede e attutisci."
+    }
+  ],
+  "cue": "Polsi che girano, salti piccoli.",
+  "feel": "Polpacci che lavorano e fiato che sale.",
+  "stop": "Fermati se senti dolore a tibie, tendine d'Achille o ginocchia.",
+  "sources": [
+    "ace-jumprope"
+  ],
+  "reviewedBy": null
+}

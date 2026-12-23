@@ -1,0 +1,46 @@
+{
+  "id": "thruster",
+  "name": "Thruster",
+  "aliases": [
+    "thruster",
+    "thrusters",
+    "squat con spinta sopra la testa",
+    "thruster manubri"
+  ],
+  "libraryIds": [
+    "Kettlebell_Thruster"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Cosce, glutei, spalle, tricipiti",
+  "setup": [
+    "Porta due manubri o due kettlebell all'altezza delle spalle, gomiti un po' in avanti.",
+    "Piedi poco più larghi delle spalle, punte leggermente in fuori."
+  ],
+  "steps": [
+    "Scendi in squat col busto alto.",
+    "Risali spingendo forte con le gambe.",
+    "Sfrutta la spinta e porta i pesi sopra la testa distendendo le braccia.",
+    "Riporta i pesi alle spalle e scendi subito nello squat successivo."
+  ],
+  "mistakes": [
+    {
+      "error": "Spingere con le braccia prima di finire lo squat.",
+      "fix": "Prima le gambe, poi le braccia."
+    },
+    {
+      "error": "Inarcare la schiena sopra la testa.",
+      "fix": "Addome e glutei stretti, pesi sopra le spalle."
+    },
+    {
+      "error": "Talloni che si staccano.",
+      "fix": "Peso su tutto il piede; scendi solo quanto controlli."
+    }
+  ],
+  "cue": "Squat, spinta, braccia: un movimento solo.",
+  "feel": "Gambe e spalle che lavorano, fiato che sale.",
+  "stop": "Fermati se senti dolore a spalle, schiena o ginocchia, o giramenti di testa.",
+  "sources": [
+    "exrx-thruster"
+  ],
+  "reviewedBy": null
+}

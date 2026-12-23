@@ -1,0 +1,47 @@
+{
+  "id": "vogatore",
+  "name": "Vogatore",
+  "aliases": [
+    "vogatore",
+    "remoergometro",
+    "rowing machine",
+    "rower"
+  ],
+  "libraryIds": [
+    "Rowing_Stationary"
+  ],
+  "kind": "macchina",
+  "muscles": "Gambe, glutei, schiena, braccia",
+  "setup": [
+    "Allaccia i piedi con la cinghia sulla parte più larga del piede.",
+    "Impugna la maniglia; parti con ginocchia piegate, tibie quasi verticali, braccia distese e busto un po' in avanti."
+  ],
+  "steps": [
+    "Spingi con le gambe.",
+    "Quando le gambe sono quasi distese, porta indietro il busto e poi tira la maniglia sotto le costole.",
+    "Ritorna al contrario: prima distendi le braccia, poi inclina il busto, infine piega le ginocchia.",
+    "La spinta è decisa, il ritorno più lento."
+  ],
+  "mistakes": [
+    {
+      "error": "Tirare subito con le braccia.",
+      "fix": "L'ordine è gambe, busto, braccia."
+    },
+    {
+      "error": "Schiena curva.",
+      "fix": "Piegati dalle anche, petto aperto."
+    },
+    {
+      "error": "Ginocchia che si piegano prima che le mani le superino.",
+      "fix": "Al ritorno aspetta che la maniglia abbia passato le ginocchia."
+    }
+  ],
+  "cue": "Gambe, busto, braccia; poi al contrario.",
+  "feel": "Spinta nelle gambe, lavoro sulla schiena e fiato che sale.",
+  "stop": "Fermati se senti dolore lombare, giramenti di testa o fiato corto anomalo.",
+  "sources": [
+    "concept2-row",
+    "britishrowing"
+  ],
+  "reviewedBy": null
+}

@@ -1,0 +1,46 @@
+{
+  "id": "spinta-slitta",
+  "name": "Spinta della slitta",
+  "aliases": [
+    "spinta della slitta",
+    "slitta",
+    "sled push",
+    "spinta slitta"
+  ],
+  "libraryIds": [
+    "Sled_Push"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Quadricipiti, glutei, polpacci, addome",
+  "setup": [
+    "Carica la slitta, controlla che la corsia sia libera e usa scarpe con buona presa.",
+    "Mani sui montanti, a braccia distese o piegate, un piede avanti e uno dietro."
+  ],
+  "steps": [
+    "Inclina il corpo contro la slitta, schiena dritta e addome contratto.",
+    "Spingi il pavimento indietro con l'avampiede.",
+    "Fai passi corti e continui fino alla fine del tratto."
+  ],
+  "mistakes": [
+    {
+      "error": "Stare quasi in piedi.",
+      "fix": "Inclinati di più: la spinta va in avanti, non in basso."
+    },
+    {
+      "error": "Schiena curva o fianchi che cedono.",
+      "fix": "Irrigidisci il tronco e tieni la testa in linea."
+    },
+    {
+      "error": "Carico che ti blocca a ogni passo.",
+      "fix": "Togli peso: la slitta deve muoversi con continuità."
+    }
+  ],
+  "cue": "Inclinato, passi corti, non fermarti.",
+  "feel": "Lavoro forte sulle cosce e fiato che sale.",
+  "stop": "Fermati se senti dolore, giramenti di testa o nausea.",
+  "sources": [
+    "hyrox-rules",
+    "exrx-sled"
+  ],
+  "reviewedBy": null
+}

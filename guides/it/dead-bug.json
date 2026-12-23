@@ -1,0 +1,46 @@
+{
+  "id": "dead-bug",
+  "name": "Dead bug",
+  "aliases": [
+    "dead bug",
+    "insetto morto",
+    "deadbug"
+  ],
+  "libraryIds": [
+    "Dead_Bug"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, muscoli profondi del tronco",
+  "setup": [
+    "Sdraiato sulla schiena, braccia tese verso il soffitto.",
+    "Anche e ginocchia piegate a 90 gradi, gambe sollevate.",
+    "Contrai l'addome e tieni la zona lombare vicina al pavimento."
+  ],
+  "steps": [
+    "Allunga lentamente un braccio dietro la testa e la gamba opposta in avanti.",
+    "Fermati poco prima di toccare terra.",
+    "Torna al centro e cambia lato, respirando senza fretta."
+  ],
+  "mistakes": [
+    {
+      "error": "La schiena si stacca da terra.",
+      "fix": "Scendi di meno o tieni il ginocchio piegato."
+    },
+    {
+      "error": "Andare veloce.",
+      "fix": "Muoviti piano: conta il controllo."
+    },
+    {
+      "error": "Trattenere il fiato.",
+      "fix": "Butta fuori l'aria mentre allunghi."
+    }
+  ],
+  "cue": "Schiena giù, braccio e gamba opposti.",
+  "feel": "Lavoro sull'addome, schiena ferma.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "nasm-deadbug",
+    "ace-deadbug"
+  ],
+  "reviewedBy": null
+}

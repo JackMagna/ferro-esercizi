@@ -1,0 +1,48 @@
+{
+  "id": "nordic-curl",
+  "name": "Nordic curl",
+  "aliases": [
+    "nordic curl",
+    "nordic hamstring curl",
+    "curl nordico",
+    "glute ham raise"
+  ],
+  "libraryIds": [
+    "Natural_Glute_Ham_Raise",
+    "Glute_Ham_Raise"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Femorali, glutei, polpacci",
+  "setup": [
+    "In ginocchio su un cuscino, caviglie bloccate da un compagno o da un supporto stabile.",
+    "Busto dritto, glutei contratti: una linea da spalle a ginocchia.",
+    "Se usi la panca glute ham, regola la pedana in modo che le ginocchia stiano appena dietro il cuscino."
+  ],
+  "steps": [
+    "Lasciati scendere in avanti lentamente, frenando con la parte dietro delle cosce.",
+    "Tieni le anche distese finché riesci a controllare.",
+    "Vicino al pavimento, appoggia le mani per fermarti.",
+    "Datti una spinta con le mani e torna su tirando con i femorali."
+  ],
+  "mistakes": [
+    {
+      "error": "Piegarsi alle anche.",
+      "fix": "Stringi i glutei: scende tutto il busto in un blocco solo."
+    },
+    {
+      "error": "Cadere di colpo.",
+      "fix": "Scendi solo finché controlli, poi usa le mani; con i giorni andrai più giù."
+    },
+    {
+      "error": "Iniziare con troppe ripetizioni.",
+      "fix": "Parti con poche ripetizioni: è un esercizio molto impegnativo."
+    }
+  ],
+  "cue": "Cadi piano, anche distese.",
+  "feel": "Lavoro intenso dietro le cosce.",
+  "stop": "Fermati se senti una fitta o un crampo dietro la coscia, o dolore al ginocchio.",
+  "sources": [
+    "hk-nordic"
+  ],
+  "reviewedBy": null
+}

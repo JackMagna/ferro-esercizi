@@ -1,10 +1,10 @@
 // Corpo libero: piegamenti, plank, dip, trazioni. Codice MIT, animazioni CC BY-SA 4.0.
 import { V, PALETTE, BODY, torso, leg, arm, tube, box, deg, lerp, scene, rep, hold, SIDES, pad } from '../lib/kit.js';
 
-const LINE = BODY.thigh + BODY.shin + 0.45; // caviglia → spalla con il corpo dritto
+export const LINE = BODY.thigh + BODY.shin + 0.45; // caviglia → spalla con il corpo dritto
 
 /** Corpo dritto appoggiato sulle punte: angolo del corpo dato dall'altezza delle spalle. */
-function straightBody(ankle, shoulderY) {
+export function straightBody(ankle, shoulderY) {
   const g = Math.asin((shoulderY - ankle.y) / LINE);
   const dir = V(Math.cos(g), Math.sin(g), 0);
   const pelvis = ankle.clone().addScaledVector(dir, BODY.thigh + BODY.shin - 0.01);
@@ -12,7 +12,7 @@ function straightBody(ankle, shoulderY) {
   return { pelvis, lean, dir };
 }
 
-function toesDown(j, ankle, z) {
+export function toesDown(j, ankle, z) {
   for (const [s, zz] of SIDES) {
     leg(j, s, ankle.clone().setZ(zz * z), V(-0.25, -1, 0), V(0, -1, 0), V(-1, 0.25, 0));
   }

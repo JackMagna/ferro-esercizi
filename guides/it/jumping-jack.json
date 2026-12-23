@@ -1,0 +1,44 @@
+{
+  "id": "jumping-jack",
+  "name": "Jumping jack",
+  "aliases": [
+    "jumping jack",
+    "jumping jacks",
+    "salti a gambe divaricate"
+  ],
+  "libraryIds": [
+    "Jumping_Jacks"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Gambe, polpacci, spalle",
+  "setup": [
+    "In piedi, piedi uniti, braccia lungo i fianchi.",
+    "Scarpe ben allacciate e spazio libero intorno."
+  ],
+  "steps": [
+    "Salta aprendo le gambe e alza le braccia sopra la testa.",
+    "Salta di nuovo, chiudi le gambe e riporta giù le braccia.",
+    "Continua a ritmo regolare, respirando."
+  ],
+  "mistakes": [
+    {
+      "error": "Atterrare sui talloni a gambe tese.",
+      "fix": "Atterra sull'avampiede con le ginocchia morbide."
+    },
+    {
+      "error": "Ginocchia che cadono in dentro.",
+      "fix": "Tienile in linea con le punte."
+    },
+    {
+      "error": "Braccia a metà.",
+      "fix": "Portale fin sopra la testa, se le spalle lo permettono."
+    }
+  ],
+  "cue": "Leggero e a ritmo.",
+  "feel": "Riscaldamento di tutto il corpo e fiato che sale.",
+  "stop": "Fermati se senti dolore a ginocchia o caviglie, o giramenti di testa.",
+  "sources": [
+    "nasm-jacks"
+  ],
+  "reviewedBy": null
+}

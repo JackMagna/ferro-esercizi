@@ -1,0 +1,47 @@
+{
+  "id": "curl-inverso",
+  "name": "Curl inverso",
+  "aliases": [
+    "curl inverso",
+    "reverse curl",
+    "curl presa prona",
+    "curl a presa inversa"
+  ],
+  "libraryIds": [
+    "Reverse_Barbell_Curl",
+    "Standing_Dumbbell_Reverse_Curl",
+    "Reverse_Cable_Curl"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Avambracci, brachiale, bicipiti",
+  "setup": [
+    "In piedi, bilanciere, manubri o sbarra del cavo basso con i palmi rivolti in basso.",
+    "Mani alla larghezza delle spalle, gomiti vicini ai fianchi, polsi dritti."
+  ],
+  "steps": [
+    "Piega i gomiti e porta il peso verso le spalle.",
+    "Fermati quando gli avambracci sono quasi verticali, senza spostare i gomiti.",
+    "Scendi lentamente fino a braccia distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Polsi che si piegano.",
+      "fix": "Tienili in linea con l'avambraccio; se non ci riesci, togli peso."
+    },
+    {
+      "error": "Dondolare il busto.",
+      "fix": "Glutei e addome stretti, muovi solo gli avambracci."
+    },
+    {
+      "error": "Gomiti che vanno avanti.",
+      "fix": "Tienili fermi ai fianchi."
+    }
+  ],
+  "cue": "Polsi dritti, gomiti fermi.",
+  "feel": "Lavoro sopra l'avambraccio e sul davanti del braccio.",
+  "stop": "Fermati se senti dolore a polsi o gomiti.",
+  "sources": [
+    "gravitus-revcurl"
+  ],
+  "reviewedBy": null
+}

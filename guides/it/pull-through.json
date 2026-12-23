@@ -1,0 +1,46 @@
+{
+  "id": "pull-through",
+  "name": "Pull through al cavo",
+  "aliases": [
+    "pull through",
+    "pull through al cavo",
+    "cable pull through",
+    "tirata tra le gambe al cavo"
+  ],
+  "libraryIds": [
+    "Pull_Through"
+  ],
+  "kind": "cavi",
+  "muscles": "Glutei, femorali, schiena bassa",
+  "setup": [
+    "Carrucola in basso con la corda; dai le spalle alla macchina, con il cavo tra le gambe.",
+    "Afferra la corda e fai un paio di passi avanti, finché il cavo è in tensione.",
+    "Piedi poco più larghi delle spalle, ginocchia appena piegate."
+  ],
+  "steps": [
+    "Porta le anche indietro e lascia andare le mani tra le gambe, schiena dritta.",
+    "Scendi finché senti allungare dietro le cosce.",
+    "Spingi le anche in avanti e torna in piedi stringendo i glutei."
+  ],
+  "mistakes": [
+    {
+      "error": "Fare uno squat.",
+      "fix": "Le anche vanno indietro, le ginocchia restano quasi ferme."
+    },
+    {
+      "error": "Tirare la corda con le braccia.",
+      "fix": "Braccia distese: muovono solo le anche."
+    },
+    {
+      "error": "Buttarsi indietro in cima.",
+      "fix": "Fermati dritto in piedi, senza inarcare la schiena."
+    }
+  ],
+  "cue": "Anche indietro, poi avanti con i glutei.",
+  "feel": "Lavoro nei glutei e dietro le cosce.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "wtg-pullthrough"
+  ],
+  "reviewedBy": null
+}

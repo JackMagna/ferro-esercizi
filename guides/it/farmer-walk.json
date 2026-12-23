@@ -1,0 +1,47 @@
+{
+  "id": "farmer-walk",
+  "name": "Farmer walk",
+  "aliases": [
+    "farmer walk",
+    "farmer carry",
+    "camminata del contadino",
+    "farmer's walk"
+  ],
+  "libraryIds": [
+    "Farmers_Walk"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Presa, trapezi, addome, gambe",
+  "setup": [
+    "Due pesi uguali (manubri, kettlebell o maniglie da farmer) ai lati dei piedi.",
+    "Libera il percorso e decidi prima distanza o tempo."
+  ],
+  "steps": [
+    "Piega anche e ginocchia, schiena dritta, e alza i pesi come in uno stacco.",
+    "Stai dritto, spalle indietro, sguardo avanti.",
+    "Cammina a passi corti e controllati.",
+    "Fermati e appoggia i pesi piegando le gambe."
+  ],
+  "mistakes": [
+    {
+      "error": "Spalle chiuse e schiena curva.",
+      "fix": "Petto alto; se non ci riesci, riduci il peso."
+    },
+    {
+      "error": "Dondolare da un lato all'altro.",
+      "fix": "Addome contratto e passi brevi."
+    },
+    {
+      "error": "Raccogliere o posare i pesi piegando la schiena.",
+      "fix": "Usa le gambe, anche quando sei stanco."
+    }
+  ],
+  "cue": "Alto, stretto, passi corti.",
+  "feel": "Lavoro sulla presa, le spalle alte e il tronco.",
+  "stop": "Fermati se senti dolore alla schiena o se la presa sta cedendo.",
+  "sources": [
+    "hk-farmer",
+    "nsca-carry"
+  ],
+  "reviewedBy": null
+}

@@ -11,10 +11,10 @@ const UP = V(0, 1, 0);
 const X = V(1, 0, 0);
 const Zv = V(0, 0, 1);
 
-const mat = (add, x0 = -1.0, x1 = 0.9, w = 0.7) => add(box(V((x0 + x1) / 2, 0.012, 0), [x1 - x0, 0.02, w], 0x2f4a3f));
+export const mat = (add, x0 = -1.0, x1 = 0.9, w = 0.7) => add(box(V((x0 + x1) / 2, 0.012, 0), [x1 - x0, 0.02, w], 0x2f4a3f));
 
 /** Mano chiusa su p con il polso già deciso: avambraccio da elbow a wrist. */
-function setForearm(j, s, elbow, wrist) {
+export function setForearm(j, s, elbow, wrist) {
   j['elbow' + s] = elbow;
   j['wrist' + s] = wrist;
   j['hand' + s] = wrist.clone().addScaledVector(wrist.clone().sub(elbow).normalize(), 0.07);
@@ -225,7 +225,7 @@ const benchDip = scene({
 
 const standing = (j) => { standLegs(j, 0, 0.12); return j; };
 
-function standScene(id, { phases, view = [40, 8, 4.3], target = V(0.05, 1.05, 0), props: makeProps, setup, move, act, marks }) {
+export function standScene(id, { phases, view = [40, 8, 4.3], target = V(0.05, 1.05, 0), props: makeProps, setup, move, act, marks }) {
   return scene({
     id, phases, view, target,
     build({ add, man }) {
@@ -493,7 +493,7 @@ const straightArm = scene({
 });
 
 /** In ginocchio, tibie a terra dietro: bacino sopra le ginocchia (rialzo per i talloni). */
-function kneel(j, knee, { toes = true } = {}) {
+export function kneel(j, knee, { toes = true } = {}) {
   for (const [s, z] of SIDES) {
     const kn = knee.clone().setZ(z * 0.12);
     const ankle = kn.clone().add(V(-BODY.shin, 0, 0));
@@ -937,7 +937,7 @@ const goodMorning = scene({
   },
 });
 
-function kettlebell() {
+export function kettlebell() {
   const g = new THREE.Group();
   g.add(disc(V(0, -0.1, 0), UP, 0.095, 0.15));
   g.add(disc(V(0, -0.02, 0), UP, 0.07, 0.04));

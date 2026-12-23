@@ -1,0 +1,46 @@
+{
+  "id": "woodchopper",
+  "name": "Woodchopper al cavo",
+  "aliases": [
+    "woodchopper",
+    "wood chop",
+    "taglialegna al cavo",
+    "cable woodchop"
+  ],
+  "libraryIds": [
+    "Standing_Cable_Wood_Chop"
+  ],
+  "kind": "cavi",
+  "muscles": "Obliqui, addome, spalle",
+  "setup": [
+    "Carrucola in alto con una maniglia; mettiti di fianco, piedi alla larghezza delle spalle.",
+    "Prendi la maniglia con due mani, braccia quasi distese, con il cavo un po' in tensione."
+  ],
+  "steps": [
+    "Porta le mani in diagonale verso il basso, fino al fianco opposto.",
+    "Ruota busto e anche insieme, lasciando girare il piede dietro.",
+    "Risali lentamente lungo la stessa linea.",
+    "Finisci le ripetizioni e cambia lato."
+  ],
+  "mistakes": [
+    {
+      "error": "Tirare solo con le braccia.",
+      "fix": "Il movimento parte dal busto, le braccia accompagnano."
+    },
+    {
+      "error": "Ruotare con il piede piantato.",
+      "fix": "Ruota sull'avampiede: il ginocchio ti ringrazia."
+    },
+    {
+      "error": "Farsi trascinare al ritorno.",
+      "fix": "Frena il cavo e usa un peso che controlli."
+    }
+  ],
+  "cue": "Diagonale dall'alto al fianco, col busto.",
+  "feel": "Lavoro sui fianchi dell'addome.",
+  "stop": "Fermati se senti dolore a schiena, ginocchio o spalla.",
+  "sources": [
+    "sweat-woodchop"
+  ],
+  "reviewedBy": null
+}

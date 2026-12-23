@@ -1,0 +1,47 @@
+{
+  "id": "superman",
+  "name": "Superman a terra",
+  "aliases": [
+    "superman",
+    "superman a terra",
+    "estensioni lombari a terra",
+    "supermans"
+  ],
+  "libraryIds": [
+    "Superman"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Lombari, glutei, parte posteriore delle spalle",
+  "setup": [
+    "A pancia in giù su un tappetino, gambe distese.",
+    "Braccia distese in avanti, sguardo a terra."
+  ],
+  "steps": [
+    "Contrai addome e glutei.",
+    "Solleva insieme braccia, petto e gambe di pochi centimetri.",
+    "Tieni uno o due secondi respirando.",
+    "Scendi lentamente."
+  ],
+  "mistakes": [
+    {
+      "error": "Alzare la testa guardando avanti.",
+      "fix": "Collo in linea con la schiena, sguardo al pavimento."
+    },
+    {
+      "error": "Salire il più possibile.",
+      "fix": "Bastano pochi centimetri: allungati invece di inarcarti."
+    },
+    {
+      "error": "Dare slanci.",
+      "fix": "Sali e scendi piano."
+    }
+  ],
+  "cue": "Allungati, poco e con controllo.",
+  "feel": "Lavoro leggero su lombari e glutei.",
+  "stop": "Fermati se senti dolore o fastidio che aumenta nella schiena o al collo.",
+  "sources": [
+    "ace-superman",
+    "exrx-superman"
+  ],
+  "reviewedBy": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pallof-press",
+  "name": "Pallof press",
+  "aliases": [
+    "pallof press",
+    "pallof",
+    "anti rotazione al cavo"
+  ],
+  "libraryIds": [
+    "Pallof_Press"
+  ],
+  "kind": "cavi",
+  "muscles": "Addome, obliqui, glutei",
+  "setup": [
+    "Carrucola all'altezza del petto con una maniglia; mettiti di fianco alla macchina.",
+    "Allontanati finché il cavo tira, piedi alla larghezza delle anche, ginocchia morbide.",
+    "Tieni la maniglia al petto con due mani."
+  ],
+  "steps": [
+    "Contrai addome e glutei.",
+    "Distendi le braccia dritte davanti al petto, senza lasciarti ruotare.",
+    "Tieni uno o due secondi, poi riporta le mani al petto.",
+    "Finisci e ripeti girato dall'altra parte."
+  ],
+  "mistakes": [
+    {
+      "error": "Il busto ruota verso la macchina.",
+      "fix": "Togli peso: anche e spalle guardano sempre avanti."
+    },
+    {
+      "error": "Spalle che salgono.",
+      "fix": "Spalle basse e rilassate."
+    },
+    {
+      "error": "Inclinarsi per contrastare il cavo.",
+      "fix": "Resta dritto sopra i piedi."
+    }
+  ],
+  "cue": "Spingi avanti e non ruotare.",
+  "feel": "Lavoro sull'addome e sui fianchi, senza muoverti.",
+  "stop": "Fermati se senti dolore alla schiena o alla spalla.",
+  "sources": [
+    "catalyst-pallof",
+    "gravitus-pallof"
+  ],
+  "reviewedBy": null
+}
