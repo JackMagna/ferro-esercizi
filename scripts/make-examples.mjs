@@ -24,7 +24,7 @@ const withCss = head.includes('.toc{') ? head : head.replace('</style>', extraCs
 // Dati per i motori di ricerca: titolo, descrizione, anteprima per i social e i video come VideoObject.
 const SITE = 'https://jackmagna.github.io/ferro-esercizi/';
 const PAGE = SITE + 'esempi/';
-const DATE = '2026-12-22';
+const DATE = '2026-12-23';
 const LICENSE = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const desc = `${items.length} esercizi da palestra animati in 3D, con il disegno della posizione e le istruzioni in italiano: macchine, cavi, pesi liberi e corpo libero. Gratis, licenza CC BY-SA 4.0.`;
 const media = (id, ext) => `${SITE}dist/animations/${id}.${ext}`;

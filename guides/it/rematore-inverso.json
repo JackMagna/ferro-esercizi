@@ -1,0 +1,48 @@
+{
+  "id": "rematore-inverso",
+  "name": "Rematore inverso (trazioni orizzontali)",
+  "aliases": [
+    "rematore inverso",
+    "trazioni orizzontali",
+    "inverted row",
+    "australian pull up"
+  ],
+  "libraryIds": [
+    "Inverted_Row",
+    "Inverted_Row_with_Straps"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Dorsali, muscoli tra le scapole, bicipiti",
+  "setup": [
+    "Fissa una sbarra (anche al multipower) circa all'altezza della vita, oppure usa le cinghie da sospensione; controlla che tengano.",
+    "Sdraiati sotto, impugna poco più largo delle spalle, braccia distese.",
+    "Talloni a terra, corpo dritto dalle spalle ai piedi."
+  ],
+  "steps": [
+    "Contrai addome e glutei.",
+    "Tira il petto verso la sbarra stringendo le scapole.",
+    "Scendi lentamente fino a braccia distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Bacino che cade.",
+      "fix": "Stringi i glutei; se non ci riesci, piega le ginocchia e appoggia i piedi."
+    },
+    {
+      "error": "Spingere il mento avanti per arrivare alla sbarra.",
+      "fix": "Sale il petto, la testa resta in linea."
+    },
+    {
+      "error": "Fare mezzo movimento.",
+      "fix": "Alza la sbarra per renderlo più facile e usa tutta l'escursione."
+    }
+  ],
+  "cue": "Corpo rigido, petto alla sbarra.",
+  "feel": "Lavoro su schiena e bicipiti.",
+  "stop": "Fermati se senti dolore a spalle o gomiti.",
+  "sources": [
+    "exrx-invrow",
+    "exrx-suspended-row"
+  ],
+  "reviewedBy": null
+}

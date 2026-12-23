@@ -1,0 +1,45 @@
+{
+  "id": "v-up",
+  "name": "V-up (sit-up a libro)",
+  "aliases": [
+    "v-up",
+    "v up",
+    "sit up a libro",
+    "jackknife sit up"
+  ],
+  "libraryIds": [
+    "Jackknife_Sit-Up"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, flessori dell'anca",
+  "setup": [
+    "Sdraiato sulla schiena, gambe distese.",
+    "Braccia tese oltre la testa, addome contratto."
+  ],
+  "steps": [
+    "Alza insieme busto e gambe, portando le mani verso i piedi.",
+    "Il corpo forma una V, in equilibrio sui glutei.",
+    "Scendi lentamente fino quasi a terra."
+  ],
+  "mistakes": [
+    {
+      "error": "Lanciarsi con le braccia.",
+      "fix": "Sali con l'addome, a ritmo controllato."
+    },
+    {
+      "error": "Schiena che si inarca in discesa.",
+      "fix": "Scendi di meno o piega le ginocchia."
+    },
+    {
+      "error": "Tirare con il collo.",
+      "fix": "Sguardo ai piedi, mento non schiacciato sul petto."
+    }
+  ],
+  "cue": "Mani e piedi si incontrano.",
+  "feel": "Lavoro intenso sull'addome.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "catalyst-vup"
+  ],
+  "reviewedBy": null
+}

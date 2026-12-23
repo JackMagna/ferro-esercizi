@@ -1,0 +1,47 @@
+{
+  "id": "kickback-glutei-cavo",
+  "name": "Kickback glutei al cavo",
+  "aliases": [
+    "kickback glutei",
+    "slanci glutei al cavo",
+    "cable glute kickback",
+    "kickback al cavo"
+  ],
+  "libraryIds": [
+    "One-Legged_Cable_Kickback"
+  ],
+  "kind": "cavi",
+  "muscles": "Glutei, femorali",
+  "setup": [
+    "Carrucola tutta in basso, cavigliera agganciata al cavo e allacciata a una caviglia.",
+    "Guarda la macchina, tieniti al telaio e fai un passo indietro finché il cavo è in tensione.",
+    "Busto un po' inclinato in avanti, schiena dritta, ginocchio d'appoggio morbido."
+  ],
+  "steps": [
+    "Spingi indietro la gamba con la cavigliera, partendo dall'anca.",
+    "Fermati quando senti il gluteo tutto contratto, senza muovere il bacino, e tieni un istante.",
+    "Riporta la gamba avanti lentamente, senza far sbattere i pesi.",
+    "Finisci le ripetizioni e cambia gamba."
+  ],
+  "mistakes": [
+    {
+      "error": "Inarcare la schiena per alzare di più la gamba.",
+      "fix": "Fermati prima: l'altezza la decide l'anca, non la zona lombare."
+    },
+    {
+      "error": "Ruotare il bacino di lato.",
+      "fix": "Anche rivolte verso la macchina e addome contratto."
+    },
+    {
+      "error": "Dare slanci.",
+      "fix": "Togli peso e rallenta, soprattutto nel ritorno."
+    }
+  ],
+  "cue": "Spingi il tallone indietro, bacino fermo.",
+  "feel": "Lavoro nel gluteo della gamba che si muove.",
+  "stop": "Fermati se senti dolore lombare o all'anca.",
+  "sources": [
+    "exrx-kickback"
+  ],
+  "reviewedBy": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "burpee",
+  "name": "Burpee",
+  "aliases": [
+    "burpee",
+    "burpees",
+    "squat thrust con salto"
+  ],
+  "libraryIds": [
+    "Burpees"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Cosce, glutei, petto, spalle, addome",
+  "setup": [
+    "In piedi, piedi alla larghezza delle spalle.",
+    "Fai spazio intorno a te, su un fondo non scivoloso."
+  ],
+  "steps": [
+    "Accovacciati e appoggia le mani a terra davanti ai piedi.",
+    "Porta i piedi indietro in posizione di plank e fai un piegamento.",
+    "Riporta i piedi vicino alle mani.",
+    "Salta in alto con le braccia sopra la testa e atterra morbido."
+  ],
+  "mistakes": [
+    {
+      "error": "Bacino che crolla nel plank.",
+      "fix": "Addome e glutei stretti; se serve, porta i piedi indietro uno alla volta."
+    },
+    {
+      "error": "Atterrare rigido.",
+      "fix": "Piega le ginocchia e le anche per assorbire."
+    },
+    {
+      "error": "Partire troppo forte.",
+      "fix": "Tieni un ritmo che ti permetta di farli tutti bene."
+    }
+  ],
+  "cue": "Plank solido, atterraggio morbido.",
+  "feel": "Fiato che sale e lavoro su tutto il corpo.",
+  "stop": "Fermati se ti gira la testa, ti manca il fiato in modo anomalo o senti dolore.",
+  "sources": [
+    "clevelandclinic-burpee"
+  ],
+  "reviewedBy": null
+}

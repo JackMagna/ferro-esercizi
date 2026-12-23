@@ -1,0 +1,45 @@
+{
+  "id": "piegamenti-presa-stretta",
+  "name": "Piegamenti a presa stretta",
+  "aliases": [
+    "piegamenti a presa stretta",
+    "piegamenti stretti",
+    "flessioni strette",
+    "close grip push up"
+  ],
+  "libraryIds": [
+    "Push-Ups_-_Close_Triceps_Position"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Tricipiti, petto, spalle anteriori",
+  "setup": [
+    "Mani a terra sotto il petto, poco più strette delle spalle.",
+    "Gambe distese, corpo dritto dalla testa ai talloni."
+  ],
+  "steps": [
+    "Scendi piegando i gomiti, che restano vicini ai fianchi.",
+    "Arriva col petto vicino alle mani.",
+    "Spingi il pavimento e torna su a braccia distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Gomiti che si aprono in fuori.",
+      "fix": "Fai scorrere le braccia vicino al busto."
+    },
+    {
+      "error": "Bacino che cede o sedere alto.",
+      "fix": "Stringi addome e glutei; se serve, appoggia le ginocchia."
+    },
+    {
+      "error": "Mani attaccate che fanno male ai polsi.",
+      "fix": "Allontanale un po': non serve farle toccare."
+    }
+  ],
+  "cue": "Gomiti stretti, corpo dritto.",
+  "feel": "Lavoro sui tricipiti e sul petto.",
+  "stop": "Fermati se senti dolore a polsi, gomiti o spalle.",
+  "sources": [
+    "exrx-cgpushup"
+  ],
+  "reviewedBy": null
+}

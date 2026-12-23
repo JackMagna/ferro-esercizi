@@ -1,0 +1,46 @@
+{
+  "id": "flessioni-laterali",
+  "name": "Flessioni laterali con manubrio",
+  "aliases": [
+    "flessioni laterali",
+    "flessioni laterali con manubrio",
+    "inclinazioni laterali del busto",
+    "side bend"
+  ],
+  "libraryIds": [
+    "Dumbbell_Side_Bend",
+    "Barbell_Side_Bend"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Obliqui, fianchi",
+  "setup": [
+    "In piedi, piedi alla larghezza delle spalle, un manubrio in una mano lungo la coscia.",
+    "Mano libera sul fianco, busto dritto. Con il bilanciere: appoggiato sulla parte alta della schiena."
+  ],
+  "steps": [
+    "Piega il busto di lato, lentamente, finché senti allungare il fianco.",
+    "Risali contraendo il fianco fino a tornare dritto.",
+    "Finisci le ripetizioni e passa il manubrio nell'altra mano; con il bilanciere alterna i lati."
+  ],
+  "mistakes": [
+    {
+      "error": "Piegarsi in avanti o ruotare.",
+      "fix": "Muoviti solo di lato, come tra due pareti."
+    },
+    {
+      "error": "Spostare il bacino.",
+      "fix": "Anche ferme, piedi ben appoggiati."
+    },
+    {
+      "error": "Carico pesante e scatti.",
+      "fix": "Usa un peso moderato e controlla la discesa."
+    }
+  ],
+  "cue": "Solo di lato, piano.",
+  "feel": "Lavoro sui fianchi.",
+  "stop": "Fermati se senti dolore o fitte alla schiena.",
+  "sources": [
+    "exrx-sidebend"
+  ],
+  "reviewedBy": null
+}

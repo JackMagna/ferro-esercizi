@@ -1,0 +1,48 @@
+{
+  "id": "rematore-t-bar",
+  "name": "Rematore T-bar",
+  "aliases": [
+    "rematore t-bar",
+    "rematore t bar",
+    "t-bar row",
+    "rematore con barra a t"
+  ],
+  "libraryIds": [
+    "T-Bar_Row_with_Handle",
+    "Lying_T-Bar_Row"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Dorsali, muscoli tra le scapole, bicipiti",
+  "setup": [
+    "A cavallo della barra, piedi larghi, ginocchia piegate, busto inclinato con la schiena dritta.",
+    "Impugna la maniglia a braccia distese.",
+    "Se la macchina ha l'appoggio per il petto, regolalo sulla parte alta del petto e appoggiati."
+  ],
+  "steps": [
+    "Tira i pesi verso l'addome portando indietro i gomiti.",
+    "Stringi le scapole un istante.",
+    "Torna giù lentamente fino a braccia distese."
+  ],
+  "mistakes": [
+    {
+      "error": "Alzare il busto a ogni ripetizione.",
+      "fix": "Togli peso e tieni il busto fermo."
+    },
+    {
+      "error": "Schiena arrotondata.",
+      "fix": "Petto in fuori, addome contratto, sedere indietro."
+    },
+    {
+      "error": "Tirare solo con le braccia.",
+      "fix": "Parti dalle scapole e pensa ai gomiti che vanno indietro."
+    }
+  ],
+  "cue": "Busto fermo, gomiti indietro.",
+  "feel": "Lavoro al centro della schiena e sui dorsali.",
+  "stop": "Fermati se senti dolore lombare o alla spalla.",
+  "sources": [
+    "exrx-tbar",
+    "wtg-tbar"
+  ],
+  "reviewedBy": null
+}

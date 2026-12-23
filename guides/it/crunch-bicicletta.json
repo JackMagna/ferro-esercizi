@@ -1,0 +1,46 @@
+{
+  "id": "crunch-bicicletta",
+  "name": "Crunch a bicicletta",
+  "aliases": [
+    "crunch a bicicletta",
+    "bicicletta addominali",
+    "bicycle crunch",
+    "air bike"
+  ],
+  "libraryIds": [
+    "Air_Bike"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Addome, obliqui",
+  "setup": [
+    "Sdraiato sulla schiena, mani leggere dietro la testa.",
+    "Solleva i piedi, anche e ginocchia a 90 gradi, addome contratto."
+  ],
+  "steps": [
+    "Stacca le spalle da terra.",
+    "Porta un ginocchio al petto mentre distendi l'altra gamba.",
+    "Ruota il busto avvicinando il gomito opposto al ginocchio.",
+    "Cambia lato con un ritmo lento e continuo."
+  ],
+  "mistakes": [
+    {
+      "error": "Tirare il collo con le mani.",
+      "fix": "Le mani sostengono soltanto; guarda in alto."
+    },
+    {
+      "error": "Muovere solo i gomiti.",
+      "fix": "Ruota le spalle, non le braccia."
+    },
+    {
+      "error": "Schiena che si inarca.",
+      "fix": "Tieni la gamba distesa più in alto."
+    }
+  ],
+  "cue": "Spalla verso il ginocchio, piano.",
+  "feel": "Lavoro su tutto l'addome e sui fianchi.",
+  "stop": "Fermati se senti dolore lombare o al collo.",
+  "sources": [
+    "ace-bicycle"
+  ],
+  "reviewedBy": null
+}

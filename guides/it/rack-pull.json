@@ -1,0 +1,47 @@
+{
+  "id": "rack-pull",
+  "name": "Rack pull",
+  "aliases": [
+    "rack pull",
+    "stacco dal rack",
+    "stacco parziale",
+    "block pull"
+  ],
+  "libraryIds": [
+    "Rack_Pulls"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Schiena, glutei, femorali, trapezi, presa",
+  "setup": [
+    "Metti i fermi del rack poco sotto o poco sopra il ginocchio e appoggiaci la barra.",
+    "Piedi sotto le anche, gambe vicine alla barra, presa poco più larga delle spalle.",
+    "Anche indietro, ginocchia leggermente piegate, schiena dritta."
+  ],
+  "steps": [
+    "Contrai addome e dorsali e metti in tensione la barra.",
+    "Porta le anche avanti e alzati, tenendo la barra vicina alle cosce.",
+    "Finisci dritto in piedi.",
+    "Riaccompagna la barra sui fermi senza farla sbattere."
+  ],
+  "mistakes": [
+    {
+      "error": "Schiena che si arrotonda.",
+      "fix": "Metti la schiena in posizione prima di tirare e, se serve, togli peso."
+    },
+    {
+      "error": "Inclinarsi indietro in cima.",
+      "fix": "Fermati in piedi, con i glutei stretti."
+    },
+    {
+      "error": "Caricare troppo perché il movimento è corto.",
+      "fix": "Aumenta il carico poco alla volta."
+    }
+  ],
+  "cue": "Barra vicina, anche avanti.",
+  "feel": "Lavoro su schiena alta, glutei e presa.",
+  "stop": "Fermati se senti dolore lombare.",
+  "sources": [
+    "healthline-rackpull"
+  ],
+  "reviewedBy": null
+}

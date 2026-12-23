@@ -318,5 +318,149 @@
   "barbend-arnold": {
     "title": "BarBend, How to Do the Arnold Press",
     "url": "https://barbend.com/arnold-press"
+  },
+  "exrx-kickback": {
+    "title": "ExRx.net, Cable Glute Kickback",
+    "url": "https://exrx.net/WeightExercises/GluteusMaximus/CBGluteKickback"
+  },
+  "asca-trapbar": {
+    "title": "ASCA, Trap Bar Deadlift",
+    "url": "https://www.strengthandconditioning.org/exercise-highlight/2418-trap-bar-deadlift"
+  },
+  "hk-nordic": {
+    "title": "Human Kinetics, Nordic hamstring curl (estratto dal manuale NSCA)",
+    "url": "https://us.humankinetics.com/blogs/excerpt/nordic-hamstring-curl"
+  },
+  "wtg-sumo": {
+    "title": "Weight Training Guide, Dumbbell sumo squat",
+    "url": "https://weighttraining.guide/exercises/dumbbell-sumo-squat"
+  },
+  "sweat-plie": {
+    "title": "Sweat, Plie Dumbbell Squat",
+    "url": "https://sweat.com/exercises/plie-dumbbell-squat"
+  },
+  "wtg-pullthrough": {
+    "title": "Weight Training Guide, Cable pull-through",
+    "url": "https://weighttraining.guide/exercises/cable-pull-through"
+  },
+  "exrx-tbar": {
+    "title": "ExRx.net, Lever T-bar Row",
+    "url": "https://exrx.net/WeightExercises/BackGeneral/LVTBarRow"
+  },
+  "wtg-tbar": {
+    "title": "Weight Training Guide, T-bar row",
+    "url": "https://weighttraining.guide/exercises/t-bar-row"
+  },
+  "exrx-invrow": {
+    "title": "ExRx.net, Inverted Row",
+    "url": "https://exrx.net/WeightExercises/BackGeneral/BWSupineRow"
+  },
+  "exrx-suspended-row": {
+    "title": "ExRx.net, Suspended Inverted Row",
+    "url": "https://exrx.net/WeightExercises/BackGeneral/STInvertedRow"
+  },
+  "ace-superman": {
+    "title": "ACE, Supermans",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/9/supermans"
+  },
+  "exrx-superman": {
+    "title": "ExRx.net, Superman",
+    "url": "https://exrx.net/WeightExercises/ErectorSpinae/Superman"
+  },
+  "healthline-rackpull": {
+    "title": "Healthline, Rack Pull",
+    "url": "https://www.healthline.com/health/fitness/rack-pull"
+  },
+  "gravitus-revcurl": {
+    "title": "Gravitus, Reverse Curl",
+    "url": "https://gravitus.com/guides/exercises/reverse-barbell-curl"
+  },
+  "exrx-cgpushup": {
+    "title": "ExRx.net, Close Grip Push-up",
+    "url": "https://exrx.net/WeightExercises/Triceps/BWCloseGripPushup"
+  },
+  "nasm-deadbug": {
+    "title": "NASM, Dead Bug",
+    "url": "https://www.nasm.org/resource-center/exercise-library/dead-bug"
+  },
+  "ace-deadbug": {
+    "title": "ACE, Supine Dead Bug",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/147/supine-dead-bug"
+  },
+  "ace-bicycle": {
+    "title": "ACE, Supine Bicycle Crunches",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/241/supine-bicycle-crunches"
+  },
+  "exrx-sidebend": {
+    "title": "ExRx.net, Dumbbell Side Bend",
+    "url": "https://exrx.net/WeightExercises/Obliques/DBSideBend"
+  },
+  "catalyst-pallof": {
+    "title": "Catalyst Athletics, Pallof Press",
+    "url": "https://www.catalystathletics.com/exercise/526/Pallof-Press"
+  },
+  "gravitus-pallof": {
+    "title": "Gravitus, Pallof Press",
+    "url": "https://gravitus.com/guides/exercises/pallof-press"
+  },
+  "sweat-woodchop": {
+    "title": "Sweat, Cable Woodchop",
+    "url": "https://sweat.com/exercises/cable-woodchop"
+  },
+  "catalyst-vup": {
+    "title": "Catalyst Athletics, V-Up",
+    "url": "https://catalystathletics.com/exercise/313/V-Up"
+  },
+  "clevelandclinic-burpee": {
+    "title": "Cleveland Clinic, How To Do a Burpee",
+    "url": "https://health.clevelandclinic.org/how-to-do-burpee"
+  },
+  "nasm-jacks": {
+    "title": "NASM, Jumping Jacks",
+    "url": "https://www.nasm.org/resource-center/exercise-library/jumping-jacks"
+  },
+  "ace-boxjump": {
+    "title": "ACE, Box Jumps",
+    "url": "http://www.acefitness.org/resources/everyone/exercise-library/115/box-jumps"
+  },
+  "nasm-boxjump": {
+    "title": "NASM, Box Jumps",
+    "url": "https://www.nasm.org/resource-center/exercise-library/box-jumps"
+  },
+  "hk-farmer": {
+    "title": "Human Kinetics, Farmer's Carry",
+    "url": "https://us.humankinetics.com/blogs/excerpt/farmer-s-carry"
+  },
+  "nsca-carry": {
+    "title": "NSCA, Loaded Carries",
+    "url": "https://www.nsca.com/education/articles/nsca-coach/increase-hip-and-trunk-stability-with-loaded-carries"
+  },
+  "exrx-thruster": {
+    "title": "ExRx.net, Dumbbell Thruster",
+    "url": "https://exrx.net/WeightExercises/Power/DBThruster"
+  },
+  "nasm-ropes": {
+    "title": "NASM, Battle Ropes Workouts",
+    "url": "https://blog.nasm.org/battle-ropes-workouts"
+  },
+  "hyrox-rules": {
+    "title": "HYROX, regolamento Singles (Sled Push)",
+    "url": "https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf"
+  },
+  "exrx-sled": {
+    "title": "ExRx.net, Sled Push",
+    "url": "https://exrx.net/WeightExercises/Power/WTPushSprint"
+  },
+  "ace-jumprope": {
+    "title": "ACE Fit Facts, Jumping Rope",
+    "url": "https://acewebcontent.azureedge.net/assets/education-resources/lifestyle/fitfacts/pdfs/fitfacts/itemid_36.pdf"
+  },
+  "concept2-row": {
+    "title": "Concept2, tecnica di voga",
+    "url": "https://www.concept2.com/training/rowing-technique"
+  },
+  "britishrowing": {
+    "title": "British Rowing, Indoor Rowing Technique",
+    "url": "https://www.britishrowing.org/knowledge/rower-development/british-rowing-technique/indoor-rowing-technique"
   }
 }

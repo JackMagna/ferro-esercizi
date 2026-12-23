@@ -1,0 +1,48 @@
+{
+  "id": "stacco-trap-bar",
+  "name": "Stacco con trap bar",
+  "aliases": [
+    "stacco con trap bar",
+    "stacco trap bar",
+    "stacco con bilanciere esagonale",
+    "trap bar deadlift",
+    "hex bar deadlift"
+  ],
+  "libraryIds": [
+    "Trap_Bar_Deadlift"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Quadricipiti, glutei, femorali, schiena, presa",
+  "setup": [
+    "Entra al centro della barra, piedi circa alla larghezza delle anche, maniglie in linea con la metà del piede.",
+    "Piega anche e ginocchia e afferra le maniglie al centro.",
+    "Petto alto, schiena neutra, braccia distese."
+  ],
+  "steps": [
+    "Prendi fiato, contrai l'addome e metti in tensione le braccia senza ancora staccare i dischi.",
+    "Spingi il pavimento con i piedi: anche e spalle salgono insieme.",
+    "Arriva dritto in piedi stringendo i glutei.",
+    "Scendi con controllo portando indietro le anche e poi piegando le ginocchia."
+  ],
+  "mistakes": [
+    {
+      "error": "Il sedere sale prima delle spalle.",
+      "fix": "Spingi con le gambe tenendo il petto alto."
+    },
+    {
+      "error": "Schiena arrotondata alla partenza.",
+      "fix": "Sistema la schiena e contrai l'addome prima di tirare; se serve, alza la barra su dei rialzi."
+    },
+    {
+      "error": "Impugnare fuori centro e far inclinare la barra.",
+      "fix": "Metti le mani al centro delle maniglie prima di ogni serie."
+    }
+  ],
+  "cue": "Spingi via il pavimento, petto alto.",
+  "feel": "Lavoro su cosce e glutei, schiena ferma.",
+  "stop": "Fermati se senti dolore lombare o alle ginocchia.",
+  "sources": [
+    "asca-trapbar"
+  ],
+  "reviewedBy": null
+}

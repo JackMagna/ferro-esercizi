@@ -1,0 +1,47 @@
+{
+  "id": "squat-sumo-manubrio",
+  "name": "Squat sumo con manubrio",
+  "aliases": [
+    "squat sumo",
+    "squat sumo con manubrio",
+    "sumo squat",
+    "plie squat"
+  ],
+  "libraryIds": [
+    "Plie_Dumbbell_Squat"
+  ],
+  "kind": "pesi liberi",
+  "muscles": "Cosce (davanti e interno), glutei",
+  "setup": [
+    "Piedi ben più larghi delle spalle, punte rivolte in fuori.",
+    "Tieni un manubrio in verticale per un'estremità, con due mani, a braccia distese tra le gambe."
+  ],
+  "steps": [
+    "Scendi piegando insieme anche e ginocchia, col busto alto.",
+    "Spingi le ginocchia in fuori, nella direzione delle punte.",
+    "Arriva fino a cosce circa parallele al pavimento, se la schiena resta dritta.",
+    "Risali spingendo con tutto il piede e stringi i glutei in alto."
+  ],
+  "mistakes": [
+    {
+      "error": "Ginocchia che cadono in dentro.",
+      "fix": "Spingile verso le punte dei piedi."
+    },
+    {
+      "error": "Busto che si piega in avanti.",
+      "fix": "Petto alto e scendi dritto tra i talloni."
+    },
+    {
+      "error": "Tirare il peso con le braccia.",
+      "fix": "Braccia distese e ferme: lavorano le gambe."
+    }
+  ],
+  "cue": "Ginocchia in fuori, petto alto.",
+  "feel": "Lavoro su interno coscia, glutei e quadricipiti.",
+  "stop": "Fermati se senti dolore a ginocchia, anche o schiena.",
+  "sources": [
+    "wtg-sumo",
+    "sweat-plie"
+  ],
+  "reviewedBy": null
+}

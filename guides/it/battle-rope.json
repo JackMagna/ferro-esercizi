@@ -1,0 +1,45 @@
+{
+  "id": "battle-rope",
+  "name": "Corde (battle rope)",
+  "aliases": [
+    "battle rope",
+    "corde",
+    "battling ropes",
+    "onde con le corde"
+  ],
+  "libraryIds": [
+    "Battling_Ropes"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Spalle, braccia, addome, gambe",
+  "setup": [
+    "Corda ancorata a metà a un punto stabile, un capo in ogni mano.",
+    "Indietreggia lasciando la corda un po' lenta; mezzo squat, petto alto, schiena dritta."
+  ],
+  "steps": [
+    "Alza e abbassa le braccia in modo alternato per creare onde.",
+    "Fai arrivare le onde fino all'ancoraggio, aiutandoti con gambe e anche.",
+    "Respira regolare per tutto il tempo, poi fermati e recupera."
+  ],
+  "mistakes": [
+    {
+      "error": "Muovere solo le braccia, da rigidi.",
+      "fix": "Ginocchia morbide e anche che partecipano."
+    },
+    {
+      "error": "Inclinarsi indietro.",
+      "fix": "Busto fermo e leggermente avanti, addome contratto."
+    },
+    {
+      "error": "Spalle che salgono verso le orecchie.",
+      "fix": "Abbassale; se serve, fai onde più piccole."
+    }
+  ],
+  "cue": "Basso, fermo, onde fino in fondo.",
+  "feel": "Spalle e braccia che bruciano, fiato che sale.",
+  "stop": "Fermati se senti dolore alla spalla o ti manca il fiato in modo anomalo.",
+  "sources": [
+    "nasm-ropes"
+  ],
+  "reviewedBy": null
+}

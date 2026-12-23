@@ -1,0 +1,47 @@
+{
+  "id": "box-jump",
+  "name": "Box jump",
+  "aliases": [
+    "box jump",
+    "salto sul box",
+    "salto sulla cassa",
+    "box jumps"
+  ],
+  "libraryIds": [
+    "Front_Box_Jump"
+  ],
+  "kind": "corpo libero",
+  "muscles": "Cosce, glutei, polpacci",
+  "setup": [
+    "Box stabile su un fondo non scivoloso; parti con un'altezza bassa.",
+    "In piedi a un passo dal box, piedi alla larghezza delle anche."
+  ],
+  "steps": [
+    "Porta indietro anche e braccia in un mezzo squat.",
+    "Salta spingendo con le gambe e portando le braccia in avanti.",
+    "Atterra con tutto il piede sul box, morbido, ginocchia piegate.",
+    "Alzati dritto e scendi un piede alla volta."
+  ],
+  "mistakes": [
+    {
+      "error": "Scegliere un box troppo alto.",
+      "fix": "Deve bastare atterrare in mezzo squat, non rannicchiato."
+    },
+    {
+      "error": "Ginocchia che vanno in dentro.",
+      "fix": "Spingile in linea con le punte."
+    },
+    {
+      "error": "Saltare giù all'indietro.",
+      "fix": "Scendi camminando: meno colpi alle caviglie."
+    }
+  ],
+  "cue": "Salta forte, atterra piano.",
+  "feel": "Spinta esplosiva di cosce e glutei.",
+  "stop": "Fermati se senti dolore a ginocchia o tendini, o se sei troppo stanco per saltare sicuro.",
+  "sources": [
+    "ace-boxjump",
+    "nasm-boxjump"
+  ],
+  "reviewedBy": null
+}
